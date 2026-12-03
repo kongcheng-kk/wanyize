@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g23" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2f4a5c"/>
+      <stop offset="1" stop-color="#0c1a24"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g23)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <rect x="30" y="149" width="10" height="159" rx="5" fill="#ffffff" opacity="0.10"/>
+    <rect x="72" y="126" width="10" height="182" rx="5" fill="#ffffff" opacity="0.15"/>
+    <rect x="114" y="103" width="10" height="205" rx="5" fill="#ffffff" opacity="0.20"/>
+    <rect x="156" y="200" width="10" height="108" rx="5" fill="#ffffff" opacity="0.10"/>
+    <rect x="198" y="177" width="10" height="131" rx="5" fill="#ffffff" opacity="0.15"/>
+    <rect x="240" y="154" width="10" height="154" rx="5" fill="#ffffff" opacity="0.20"/>
+    <circle cx="135.0" cy="120" r="46" fill="#ffffff" opacity="0.14"/>
+    <circle cx="135.0" cy="120" r="26" fill="#ffffff" opacity="0.2"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">孤注一掷</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">No More Bets</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">2023</text>
+</svg>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>个人中心 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+  <main class="wan_container wan_main">
+    <div class="wan_page_head"><h1>个人中心</h1></div>
+
+    <div class="wan_profile_split">
+      <!-- 左：用户卡 -->
+      <aside>
+        <section class="wan_card wan_user_card" id="wan_user_card">
+          <div class="wan_skeleton" style="height:200px"></div>
+        </section>
+      </aside>
+
+      <!-- 右：Tab 内容 -->
+      <div class="wan_profile_main">
+        <div class="wan_tabs" id="wan_profile_tabs">
+          <button class="wan_active" data-tab="wish"><svg viewBox="0 0 24 24"><use href="assets/icons.svg#wan-i-heart"/></svg>想看收藏</button>
+          <button data-tab="history"><svg viewBox="0 0 24 24"><use href="assets/icons.svg#wan-i-clock"/></svg>浏览历史</button>
+          <button data-tab="reviews"><svg viewBox="0 0 24 24"><use href="assets/icons.svg#wan-i-comment"/></svg>我的评论</button>
+        </div>
+        <section class="wan_card" id="wan_profile_body"></section>
+      </div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>

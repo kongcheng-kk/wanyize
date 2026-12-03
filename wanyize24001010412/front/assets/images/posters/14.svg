@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g14" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#2b2b3d"/>
+      <stop offset="1" stop-color="#0c0c16"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g14)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <rect x="30" y="176" width="10" height="132" rx="5" fill="#ffffff" opacity="0.10"/>
+    <rect x="72" y="162" width="10" height="146" rx="5" fill="#ffffff" opacity="0.15"/>
+    <rect x="114" y="148" width="10" height="160" rx="5" fill="#ffffff" opacity="0.20"/>
+    <rect x="156" y="134" width="10" height="174" rx="5" fill="#ffffff" opacity="0.10"/>
+    <rect x="198" y="120" width="10" height="188" rx="5" fill="#ffffff" opacity="0.15"/>
+    <rect x="240" y="106" width="10" height="202" rx="5" fill="#ffffff" opacity="0.20"/>
+    <circle cx="135.0" cy="120" r="46" fill="#ffffff" opacity="0.14"/>
+    <circle cx="135.0" cy="120" r="26" fill="#ffffff" opacity="0.2"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">无间道</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">Infernal Affairs</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">2002</text>
+</svg>

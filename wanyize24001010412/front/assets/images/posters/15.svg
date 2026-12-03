@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g15" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#a8552e"/>
+      <stop offset="1" stop-color="#3d1d0d"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g15)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <path d="M -20 200 Q 67 174 135 200 T 290 200" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.12"/>
+    <path d="M -20 236 Q 67 210 135 236 T 290 236" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.16"/>
+    <path d="M -20 272 Q 67 246 135 272 T 290 272" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.20"/>
+    <path d="M -20 308 Q 67 282 135 308 T 290 308" fill="none" stroke="#ffffff" stroke-width="2.2" opacity="0.24"/>
+    <circle cx="200" cy="96" r="34" fill="#ffffff" opacity="0.22"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="24" font-weight="700" fill="#ffffff" letter-spacing="2">大话西游之大圣娶亲</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">A Chinese Odyssey</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">1995</text>
+</svg>

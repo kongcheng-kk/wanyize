@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g16" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#3d8ea6"/>
+      <stop offset="1" stop-color="#0f3a46"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g16)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <circle cx="101.5" cy="130.5" r="2.0" fill="#ffffff" opacity="0.40"/>
+    <circle cx="113.1" cy="171.3" r="1.7" fill="#ffffff" opacity="0.49"/>
+    <circle cx="16.5" cy="89.5" r="1.9" fill="#ffffff" opacity="0.26"/>
+    <circle cx="193.9" cy="91.3" r="2.8" fill="#ffffff" opacity="0.63"/>
+    <circle cx="75.3" cy="225.5" r="2.8" fill="#ffffff" opacity="0.50"/>
+    <circle cx="20.6" cy="125.1" r="2.5" fill="#ffffff" opacity="0.33"/>
+    <circle cx="68.3" cy="91.3" r="1.7" fill="#ffffff" opacity="0.55"/>
+    <circle cx="98.2" cy="117.3" r="2.5" fill="#ffffff" opacity="0.63"/>
+    <circle cx="84.9" cy="30.1" r="3.1" fill="#ffffff" opacity="0.57"/>
+    <circle cx="205.3" cy="140.4" r="1.7" fill="#ffffff" opacity="0.27"/>
+    <circle cx="87.6" cy="126.0" r="1.3" fill="#ffffff" opacity="0.51"/>
+    <circle cx="190.1" cy="23.0" r="2.9" fill="#ffffff" opacity="0.42"/>
+    <circle cx="236.3" cy="129.3" r="2.8" fill="#ffffff" opacity="0.40"/>
+    <circle cx="162.4" cy="134.8" r="1.2" fill="#ffffff" opacity="0.26"/>
+    <circle cx="70.2" cy="113.4" r="1.9" fill="#ffffff" opacity="0.44"/>
+    <circle cx="173.6" cy="112.0" r="1.8" fill="#ffffff" opacity="0.43"/>
+    <circle cx="244.6" cy="200.0" r="2.5" fill="#ffffff" opacity="0.57"/>
+    <circle cx="69.1" cy="43.2" r="1.4" fill="#ffffff" opacity="0.25"/>
+    <circle cx="16.2" cy="163.9" r="3.0" fill="#ffffff" opacity="0.25"/>
+    <circle cx="180.2" cy="236.3" r="2.7" fill="#ffffff" opacity="0.27"/>
+    <circle cx="168.5" cy="78.8" r="1.6" fill="#ffffff" opacity="0.21"/>
+    <circle cx="141.1" cy="231.4" r="1.4" fill="#ffffff" opacity="0.27"/>
+    <circle cx="108.0" cy="28.9" r="2.1" fill="#ffffff" opacity="0.53"/>
+    <circle cx="125.5" cy="29.0" r="1.3" fill="#ffffff" opacity="0.29"/>
+    <circle cx="175.5" cy="232.7" r="2.2" fill="#ffffff" opacity="0.25"/>
+    <circle cx="66.3" cy="115.7" r="1.4" fill="#ffffff" opacity="0.25"/>
+    <circle cx="135.0" cy="140" r="42" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.4"/>
+    <ellipse cx="135.0" cy="140" rx="62" ry="18" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.3" transform="rotate(-18 135.0 140)"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">楚门的世界</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">The Truman Show</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">1998</text>
+</svg>

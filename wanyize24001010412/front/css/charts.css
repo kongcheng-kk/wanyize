@@ -1,0 +1,10 @@
+/* 万逸泽的电影 —— 图表页样式 */
+.wan_main { padding-top: 22px; }
+.wan_charts_grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.wan_chart_card canvas { display: block; margin: 6px auto 0; max-width: 100%; }
+.wan_chart_tag { margin-left: auto; color: var(--wan-text-light, #9aa5a0); font-size: 11.5px; background: #f2f6f3; padding: 3px 9px; border-radius: 10px; }
+
+.wan_chart_stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; margin: 18px 0 8px; }
+.wan_cstat { background: var(--wan_white); border-radius: var(--wan_radius-lg); box-shadow: var(--wan-shadow, var(--wan_shadow)); padding: 18px; text-align: center; }
+.wan_cstat b { display: block; font-size: 26px; color: var(--wan_green); font-weight: 800; }
+.wan_cstat span { color: var(--wan-text-light, #9aa5a0); font-size: 12.5px; }

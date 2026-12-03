@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>登录 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="wan_auth_wrap">
+    <div class="wan_auth_card wan_rise">
+      <div class="wan_auth_head">
+        <span class="wan_logo_icon"><svg><use href="assets/icons.svg#wan-i-film"/></svg></span>
+        <h1>登录 万逸泽的电影</h1>
+        <p>没有账号？<a href="register.html">立即注册</a></p>
+      </div>
+      <form id="wan_login_form" novalidate>
+        <div class="wan_form_item">
+          <label>用户名</label>
+          <input type="text" id="wan_login_name" maxlength="16" placeholder="3-16 位字母、数字或中文" autocomplete="username">
+          <div class="wan_form_msg" id="wan_msg_name"></div>
+        </div>
+        <div class="wan_form_item">
+          <label>密码</label>
+          <input type="password" id="wan_login_pw" maxlength="24" placeholder="至少 6 位" autocomplete="current-password">
+          <div class="wan_form_msg" id="wan_msg_pw"></div>
+        </div>
+        <button class="wan_btn wan_btn_primary wan_btn_block" type="submit">登 录</button>
+        <p class="wan_auth_tip">演示账号：xiaowan / 123456</p>
+        <p class="wan_auth_tip wan_tip_admin">后台管理请走 <a href="admin/login.html">管理员入口</a></p>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

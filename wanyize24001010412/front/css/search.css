@@ -1,0 +1,37 @@
+/* 万逸泽的电影 —— 搜索页样式 */
+.wan_main { padding-top: 22px; }
+
+.wan_search_big { position: relative; display: flex; gap: 10px; margin-bottom: 18px; }
+.wan_search_icon { position: absolute; left: 16px; top: 13px; width: 19px; height: 19px; color: var(--wan-text-light, #9aa5a0); }
+.wan_search_big input {
+  flex: 1; height: 48px; border: 2px solid var(--wan_line); border-radius: 10px;
+  padding: 0 20px 0 44px; font-size: 15px; background: var(--wan_white); transition: all .25s ease;
+}
+.wan_search_big input:focus { border-color: var(--wan_green); box-shadow: 0 0 0 4px rgba(0, 181, 29, .1); }
+.wan_search_big .wan_btn { height: 48px; padding: 0 30px; font-size: 15px; }
+
+.wan_suggest_box {
+  position: absolute; top: 52px; left: 0; right: 118px; background: var(--wan_white);
+  border-radius: 10px; box-shadow: 0 12px 40px rgba(20, 30, 25, .18); z-index: 60;
+  padding: 6px; display: none; animation: wan_slide_down .2s ease;
+}
+.wan_suggest_box a { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; border-radius: 7px; }
+.wan_suggest_box a:hover { background: var(--wan_green_light); }
+.wan_suggest_box em { font-style: normal; color: var(--wan-text-light, #9aa5a0); font-size: 12px; }
+
+.wan_search_mid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 8px; }
+.wan_history_box { display: flex; flex-wrap: wrap; gap: 8px; min-height: 28px; }
+.wan_history_empty { color: var(--wan-text-light, #9aa5a0); font-size: 13px; }
+.wan_tag_del { font-style: normal; margin-left: 6px; opacity: .55; font-size: 11px; }
+.wan_tag_del:hover { opacity: 1; color: #ff5a5f; }
+
+.wan_grid_search { grid-template-columns: repeat(6, 1fr); }
+
+.wan_celeb_result_row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; background: var(--wan_white); border-radius: var(--wan_radius-lg); padding: 16px; box-shadow: var(--wan_shadow); }
+.wan_celeb_result { display: flex; align-items: center; gap: 14px; padding: 10px 14px; border-radius: 9px; transition: all .2s ease; }
+.wan_celeb_result:hover { background: var(--wan_green_light); }
+.wan_celeb_result img { width: 54px; height: 54px; border-radius: 50%; object-fit: cover; }
+.wan_celeb_result b { display: block; font-size: 15px; }
+.wan_celeb_result span { color: var(--wan-text-light, #9aa5a0); font-size: 12px; }
+
+.wan_mark { background: linear-gradient(transparent 62%, rgba(0, 181, 29, .22) 62%); color: var(--wan_green_dark); font-weight: 600; padding: 0 1px; }

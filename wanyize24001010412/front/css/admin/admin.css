@@ -1,0 +1,151 @@
+/* 万逸泽的电影 —— 后台管理样式（命名前缀 wan / wa） */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #f2f5f3; color: #272c2a; font-size: 14px; min-height: 100vh;
+}
+a { text-decoration: none; color: inherit; }
+button { cursor: pointer; border: none; background: none; font-family: inherit; }
+input, select, textarea { font-family: inherit; font-size: 14px; outline: none; }
+ul, ol { list-style: none; }
+table { border-collapse: collapse; width: 100%; }
+
+/* ============ 侧边栏 ============ */
+.wa_side {
+  position: fixed; left: 0; top: 0; bottom: 0; width: 216px;
+  background: #1e2b24; color: #bcd3c4; display: flex; flex-direction: column; z-index: 100;
+}
+.wa_brand { display: flex; gap: 11px; align-items: center; padding: 22px 18px 18px; border-bottom: 1px solid #2b3d33; }
+.wa_brand_icon { width: 38px; height: 38px; border-radius: 10px; background: linear-gradient(135deg, #00d42f, #00b51d); display: flex; align-items: center; justify-content: center; color: #fff; flex-shrink: 0; }
+.wa_brand b { color: #fff; font-size: 15px; display: block; }
+.wa_brand span { font-size: 11px; color: #7d9586; letter-spacing: 3px; }
+.wa_nav { flex: 1; padding: 14px 12px; display: flex; flex-direction: column; gap: 4px; }
+.wa_nav a {
+  display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-radius: 9px;
+  color: #a7bfae; font-size: 14px; transition: all .22s ease;
+}
+.wa_nav a:hover { background: #2b3d33; color: #fff; }
+.wa_nav a.wa_active { background: #00b51d; color: #fff; font-weight: 500; box-shadow: 0 4px 14px rgba(0, 181, 29, .35); }
+.wa_side_foot { padding: 16px; border-top: 1px solid #2b3d33; font-size: 12.5px; }
+.wa_admin_info { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; color: #d8e7db; }
+.wa_admin_dot { width: 8px; height: 8px; border-radius: 50%; background: #7bf08b; box-shadow: 0 0 6px #7bf08b; animation: wa_blink 1.8s ease infinite; }
+@keyframes wa_blink { 50% { opacity: .4; } }
+.wa_front_link { display: flex; align-items: center; gap: 7px; padding: 7px 10px; border-radius: 7px; color: #a7bfae; margin-bottom: 6px; }
+.wa_front_link:hover { background: #2b3d33; color: #fff; }
+#wa_logout { display: flex; align-items: center; gap: 7px; width: 100%; padding: 7px 10px; border-radius: 7px; color: #c98d8d; }
+#wa_logout:hover { background: #3a2730; color: #ff9a9c; }
+
+/* ============ 主区 ============ */
+.wa_main { margin-left: 216px; padding: 26px 30px 40px; min-height: 100vh; }
+.wa_head { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+.wa_head h1 { font-size: 22px; font-weight: 600; }
+.wa_head .wa_sub { color: #9aa5a0; font-size: 13px; }
+
+.wa_card { background: #fff; border-radius: 12px; box-shadow: 0 2px 12px rgba(39, 44, 42, .07); padding: 20px; }
+
+/* ============ 仪表盘 ============ */
+.wa_stat_grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 18px; }
+.wa_stat { border-radius: 12px; padding: 20px 22px; color: #fff; position: relative; overflow: hidden; transition: transform .25s ease; }
+.wa_stat:hover { transform: translateY(-3px); }
+.wa_stat:nth-child(1) { background: linear-gradient(120deg, #00b51d, #00d42f); }
+.wa_stat:nth-child(2) { background: linear-gradient(120deg, #31517d, #5b8def); }
+.wa_stat:nth-child(3) { background: linear-gradient(120deg, #8e5fb1, #a06ee1); }
+.wa_stat:nth-child(4) { background: linear-gradient(120deg, #c96a1d, #f5a623); }
+.wa_stat::after { content: ""; position: absolute; right: -20px; top: -20px; width: 90px; height: 90px; border-radius: 50%; background: rgba(255, 255, 255, .12); }
+.wa_stat b { font-size: 30px; font-weight: 800; display: block; line-height: 1.2; }
+.wa_stat span { font-size: 13px; opacity: .85; }
+.wa_dash_grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 16px; margin-bottom: 18px; }
+.wa_chart_title { font-size: 15px; font-weight: 600; margin-bottom: 12px; display: flex; align-items: center; gap: 7px; }
+.wa_chart_title svg { color: #00b51d; }
+
+/* ============ 表格 ============ */
+.wa_toolbar { display: flex; gap: 12px; margin-bottom: 16px; align-items: center; }
+.wa_toolbar input {
+  height: 38px; border: 1px solid #e3e8e5; border-radius: 8px; padding: 0 15px; width: 280px;
+  transition: all .25s ease; background: #fafcfb;
+}
+.wa_toolbar input:focus { border-color: #00b51d; box-shadow: 0 0 0 3px rgba(0, 181, 29, .12); background: #fff; }
+.wa_table th {
+  text-align: left; font-size: 12.5px; color: #9aa5a0; font-weight: 500;
+  padding: 11px 12px; border-bottom: 1px solid #eef2ef; background: #fafcfb; white-space: nowrap;
+}
+.wa_table td { padding: 12px; border-bottom: 1px solid #f2f5f3; font-size: 13.5px; vertical-align: middle; }
+.wa_table tr:hover td { background: #f8fbf9; }
+.wa_table tr { transition: background .18s ease; }
+.wa_table img { width: 42px; height: 58px; object-fit: cover; border-radius: 5px; }
+.wa_table .wa_img_round { width: 40px; height: 40px; border-radius: 50%; }
+.wa_badge { display: inline-block; padding: 2px 9px; border-radius: 10px; font-size: 11.5px; background: #e8f7ea; color: #009416; }
+.wa_badge.wa_badge_warn { background: #fff4e3; color: #c96a1d; }
+.wa_badge.wa_badge_off { background: #f0f3f1; color: #9aa5a0; }
+.wa_score { color: #f5a623; font-weight: 700; }
+.wa_op { display: flex; gap: 6px; }
+.wa_op button { width: 30px; height: 30px; border-radius: 7px; display: flex; align-items: center; justify-content: center; color: #9aa5a0; transition: all .2s ease; }
+.wa_op button:hover { background: #e8f7ea; color: #00b51d; }
+.wa_op button.wa_del:hover { background: #ffefef; color: #ff5a5f; }
+
+/* ============ 按钮 ============ */
+.wan_btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 36px; padding: 0 20px; border-radius: 7px; font-size: 14px; transition: all .22s ease; }
+.wan_btn_primary { background: #00b51d; color: #fff; }
+.wan_btn_primary:hover { background: #009416; color: #fff; box-shadow: 0 5px 16px rgba(0, 181, 29, .3); }
+.wan_btn_ghost { border: 1px solid #e3e8e5; color: #6b7570; background: #fff; }
+.wan_btn_ghost:hover { border-color: #00b51d; color: #00b51d; }
+.wan_btn_danger { background: #ff5a5f; color: #fff; }
+.wan_btn_danger:hover { background: #e14b50; }
+.wan_btn_sm { height: 31px; padding: 0 15px; font-size: 13px; border-radius: 6px; }
+.wan_btn_block { width: 100%; height: 44px; font-size: 15px; }
+
+/* ============ 分页 ============ */
+.wa_pager { display: flex; justify-content: flex-end; align-items: center; gap: 7px; margin-top: 16px; flex-wrap: wrap; }
+.wa_pager button { min-width: 32px; height: 32px; border-radius: 6px; border: 1px solid #e3e8e5; background: #fff; color: #6b7570; font-size: 13px; transition: all .2s ease; }
+.wa_pager button:hover:not(:disabled) { border-color: #00b51d; color: #00b51d; }
+.wa_pager button.wa_cur { background: #00b51d; border-color: #00b51d; color: #fff; font-weight: 600; }
+.wa_pager button:disabled { opacity: .4; cursor: not-allowed; }
+.wa_pager span { color: #9aa5a0; font-size: 12px; margin-left: 6px; }
+
+/* ============ 模态 / Toast（复用前台结构） ============ */
+.wan_modal_mask { position: fixed; inset: 0; background: rgba(20, 26, 23, .5); z-index: 900; display: flex; align-items: center; justify-content: center; padding: 30px; animation: wa_fade .22s ease; }
+.wan_modal { background: #fff; border-radius: 12px; box-shadow: 0 18px 60px rgba(0, 0, 0, .22); width: 560px; max-width: 100%; max-height: 86vh; display: flex; flex-direction: column; animation: wa_pop .28s cubic-bezier(.34, 1.4, .64, 1); }
+.wan_modal_head { display: flex; align-items: center; padding: 16px 22px; border-bottom: 1px solid #eef2ef; }
+.wan_modal_head h3 { font-size: 17px; }
+.wan_modal_close { margin-left: auto; width: 30px; height: 30px; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: #9aa5a0; }
+.wan_modal_close:hover { background: #f2f5f3; color: #272c2a; }
+.wan_modal_body { padding: 18px 22px; overflow-y: auto; }
+.wan_modal_foot { padding: 14px 22px; border-top: 1px solid #eef2ef; display: flex; justify-content: flex-end; gap: 10px; }
+
+.wan_toast_wrap { position: fixed; top: 24px; left: 50%; transform: translateX(-50%); z-index: 999; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.wan_toast { display: flex; align-items: center; gap: 8px; background: rgba(39, 44, 42, .92); color: #fff; padding: 10px 20px; border-radius: 8px; font-size: 14px; animation: wa_slide .3s ease; }
+.wan_toast.wan_success svg { color: #7bf08b; }
+.wan_toast.wan_error svg { color: #ff9a9c; }
+.wan_toast.wan_out { animation: wa_fadeout .3s ease forwards; }
+
+@keyframes wa_fade { from { opacity: 0; } }
+@keyframes wa_slide { from { opacity: 0; transform: translateY(-12px); } }
+@keyframes wa_fadeout { to { opacity: 0; transform: translateY(-8px); } }
+@keyframes wa_pop { from { opacity: 0; transform: scale(.93); } }
+@keyframes wa_rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+.wa_rise { animation: wa_rise .45s ease both; }
+
+/* ============ 表单（模态内） ============ */
+.wa_form { display: grid; grid-template-columns: 1fr 1fr; gap: 13px 16px; }
+.wa_form .wa_full { grid-column: 1 / -1; }
+.wa_form label { display: block; font-size: 12.5px; color: #6b7570; margin-bottom: 5px; }
+.wa_form input, .wa_form select, .wa_form textarea {
+  width: 100%; height: 37px; border: 1px solid #e3e8e5; border-radius: 7px; padding: 0 12px; background: #fafcfb;
+  transition: all .2s ease;
+}
+.wa_form textarea { height: auto; min-height: 80px; padding: 9px 12px; resize: vertical; }
+.wa_form input:focus, .wa_form select:focus, .wa_form textarea:focus { border-color: #00b51d; background: #fff; box-shadow: 0 0 0 3px rgba(0, 181, 29, .1); }
+.wa_form_msg { color: #ff5a5f; font-size: 12px; min-height: 15px; grid-column: 1 / -1; }
+
+/* ============ 空状态 ============ */
+.wa_empty { text-align: center; padding: 50px 0; color: #9aa5a0; }
+
+/* ============ 登录页 ============ */
+.wa_login_wrap { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: radial-gradient(ellipse 700px 400px at 20% 15%, rgba(0, 181, 29, .13), transparent), radial-gradient(ellipse 600px 400px at 82% 85%, rgba(0, 181, 29, .1), transparent), #1e2b24; }
+.wa_login_card { width: 400px; max-width: 92vw; background: #fff; border-radius: 16px; box-shadow: 0 18px 60px rgba(0, 0, 0, .35); padding: 40px 40px 32px; animation: wa_pop .35s cubic-bezier(.34, 1.4, .64, 1); }
+.wa_login_head { text-align: center; margin-bottom: 26px; }
+.wa_login_head .wa_brand_icon { margin: 0 auto 14px; width: 54px; height: 54px; }
+.wa_login_head h1 { font-size: 21px; }
+.wa_login_head p { color: #9aa5a0; font-size: 13px; margin-top: 7px; }
+.wa_login_tip { text-align: center; color: #9aa5a0; font-size: 12px; margin-top: 16px; }
+.wa_err { color: #ff5a5f; font-size: 12.5px; min-height: 16px; margin-top: 4px; }

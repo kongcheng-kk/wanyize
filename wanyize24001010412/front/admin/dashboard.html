@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>仪表盘 —— 万逸泽的电影后台</title>
+  <link rel="stylesheet" href="../css/admin/admin.css">
+</head>
+<body>
+  <main class="wa_main">
+    <div class="wa_head"><h1>仪表盘</h1><span class="wa_sub">全站数据总览 · 实时统计</span></div>
+
+    <div class="wa_stat_grid" id="wa_stat_grid">
+      <div class="wa_stat"><b>—</b><span>收录影片</span></div>
+      <div class="wa_stat"><b>—</b><span>影人资料</span></div>
+      <div class="wa_stat"><b>—</b><span>累计评论</span></div>
+      <div class="wa_stat"><b>—</b><span>注册用户</span></div>
+    </div>
+
+    <div class="wa_dash_grid">
+      <section class="wa_card">
+        <div class="wa_chart_title"><svg width="16" height="16"><use href="../assets/icons.svg#wan-i-chart"/></svg>近 7 天评论趋势</div>
+        <canvas id="wa_canvas_trend" width="640" height="300"></canvas>
+      </section>
+      <section class="wa_card">
+        <div class="wa_chart_title"><svg width="16" height="16"><use href="../assets/icons.svg#wan-i-tag"/></svg>影片类型占比</div>
+        <canvas id="wa_canvas_genre" width="380" height="300"></canvas>
+      </section>
+    </div>
+
+    <section class="wa_card">
+      <div class="wa_chart_title"><svg width="16" height="16"><use href="../assets/icons.svg#wan-i-comment"/></svg>最新评论</div>
+      <table class="wa_table">
+        <thead><tr><th>用户</th><th>电影</th><th>评分</th><th>内容</th><th>时间</th></tr></thead>
+        <tbody id="wa_recent_reviews"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="../js/admin/admin-common.js"></script>
+  <script src="../js/admin/dashboard.js"></script>
+</body>
+</html>

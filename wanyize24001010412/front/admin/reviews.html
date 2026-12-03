@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>评论管理 —— 万逸泽的电影后台</title>
+  <link rel="stylesheet" href="../css/admin/admin.css">
+</head>
+<body>
+  <main class="wa_main">
+    <div class="wa_head"><h1>评论管理</h1><span class="wa_sub">增 / 删 / 改 / 查 · 搜索 · 分页</span></div>
+    <div class="wa_card">
+      <div class="wa_toolbar">
+        <input type="text" id="wa_review_kw" placeholder="搜索评论内容 / 用户名 / 电影名……">
+        <button class="wan_btn wan_btn_primary wan_btn_sm" id="wa_review_add" style="margin-left:auto">
+          <svg width="14" height="14"><use href="../assets/icons.svg#wan-i-plus"/></svg> 新增评论
+        </button>
+      </div>
+      <table class="wa_table">
+        <thead><tr>
+          <th style="width:70px">用户</th><th>电影</th><th>评分</th><th>标题</th>
+          <th>内容</th><th>有用数</th><th>时间</th><th style="width:110px">操作</th>
+        </tr></thead>
+        <tbody id="wa_review_rows"><tr><td colspan="8" class="wa_empty">加载中……</td></tr></tbody>
+      </table>
+      <div class="wa_pager" id="wa_review_pager"></div>
+    </div>
+  </main>
+
+  <script src="../js/admin/admin-common.js"></script>
+  <script src="../js/admin/reviews.js"></script>
+</body>
+</html>

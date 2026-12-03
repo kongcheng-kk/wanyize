@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g24" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#553a7d"/>
+      <stop offset="1" stop-color="#1c1030"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g24)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <circle cx="186.4" cy="213.2" r="1.6" fill="#ffffff" opacity="0.65"/>
+    <circle cx="61.0" cy="174.3" r="1.4" fill="#ffffff" opacity="0.54"/>
+    <circle cx="50.6" cy="182.5" r="2.6" fill="#ffffff" opacity="0.54"/>
+    <circle cx="120.8" cy="219.1" r="3.2" fill="#ffffff" opacity="0.25"/>
+    <circle cx="139.1" cy="240.4" r="2.7" fill="#ffffff" opacity="0.40"/>
+    <circle cx="87.7" cy="239.2" r="1.4" fill="#ffffff" opacity="0.54"/>
+    <circle cx="218.1" cy="56.3" r="1.9" fill="#ffffff" opacity="0.34"/>
+    <circle cx="145.2" cy="104.4" r="3.0" fill="#ffffff" opacity="0.62"/>
+    <circle cx="90.5" cy="225.8" r="1.3" fill="#ffffff" opacity="0.24"/>
+    <circle cx="175.0" cy="203.8" r="2.8" fill="#ffffff" opacity="0.65"/>
+    <circle cx="222.1" cy="81.3" r="2.7" fill="#ffffff" opacity="0.62"/>
+    <circle cx="36.6" cy="133.7" r="1.5" fill="#ffffff" opacity="0.26"/>
+    <circle cx="130.1" cy="174.2" r="3.1" fill="#ffffff" opacity="0.26"/>
+    <circle cx="136.3" cy="249.4" r="2.7" fill="#ffffff" opacity="0.44"/>
+    <circle cx="72.7" cy="165.1" r="1.7" fill="#ffffff" opacity="0.49"/>
+    <circle cx="171.0" cy="110.0" r="2.8" fill="#ffffff" opacity="0.38"/>
+    <circle cx="127.5" cy="211.3" r="1.7" fill="#ffffff" opacity="0.28"/>
+    <circle cx="153.0" cy="120.0" r="2.9" fill="#ffffff" opacity="0.31"/>
+    <circle cx="103.9" cy="33.3" r="2.1" fill="#ffffff" opacity="0.34"/>
+    <circle cx="122.6" cy="195.7" r="1.3" fill="#ffffff" opacity="0.65"/>
+    <circle cx="186.2" cy="206.6" r="2.3" fill="#ffffff" opacity="0.46"/>
+    <circle cx="113.1" cy="111.1" r="1.6" fill="#ffffff" opacity="0.34"/>
+    <circle cx="85.1" cy="97.3" r="3.0" fill="#ffffff" opacity="0.56"/>
+    <circle cx="169.1" cy="24.0" r="1.7" fill="#ffffff" opacity="0.44"/>
+    <circle cx="181.5" cy="116.4" r="2.5" fill="#ffffff" opacity="0.61"/>
+    <circle cx="78.7" cy="107.9" r="2.7" fill="#ffffff" opacity="0.34"/>
+    <circle cx="135.0" cy="140" r="42" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.4"/>
+    <ellipse cx="135.0" cy="140" rx="62" ry="18" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.3" transform="rotate(-18 135.0 140)"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">消失的她</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">Lost in the Stars</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">2023</text>
+</svg>

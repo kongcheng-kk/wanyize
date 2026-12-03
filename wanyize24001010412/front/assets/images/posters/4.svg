@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g4" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#4a7c59"/>
+      <stop offset="1" stop-color="#1d3a26"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g4)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <path d="M 0 190 L 45 130 L 100 190 L 150 118 L 210 190 L 270 140 L 270 260 L 0 260 Z" fill="#000000" opacity="0.22"/>
+    <path d="M 0 216 L 60 168 L 130 216 L 200 162 L 270 216 L 270 280 L 0 280 Z" fill="#000000" opacity="0.34"/>
+    <circle cx="66" cy="82" r="22" fill="#ffffff" opacity="0.3"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">阿甘正传</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">Forrest Gump</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">1994</text>
+</svg>

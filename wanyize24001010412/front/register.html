@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>注册 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/auth.css">
+</head>
+<body>
+  <main class="wan_auth_wrap">
+    <div class="wan_auth_card wan_rise">
+      <div class="wan_auth_head">
+        <span class="wan_logo_icon"><svg><use href="assets/icons.svg#wan-i-film"/></svg></span>
+        <h1>注册 万逸泽的电影</h1>
+        <p>已有账号？<a href="login.html">直接登录</a></p>
+      </div>
+      <form id="wan_reg_form" novalidate>
+        <div class="wan_form_item">
+          <label>用户名</label>
+          <input type="text" id="wan_reg_name" maxlength="16" placeholder="3-16 位字母、数字、下划线或中文" autocomplete="off">
+          <div class="wan_form_msg" id="wan_msg_name"></div>
+        </div>
+        <div class="wan_form_item">
+          <label>密码</label>
+          <input type="password" id="wan_reg_pw" maxlength="24" placeholder="至少 6 位，建议字母 + 数字组合" autocomplete="new-password">
+          <div class="wan_pw_strength" id="wan_pw_strength"><i></i><i></i><i></i></div>
+          <div class="wan_form_msg" id="wan_msg_pw"></div>
+        </div>
+        <div class="wan_form_item">
+          <label>确认密码</label>
+          <input type="password" id="wan_reg_pw2" maxlength="24" placeholder="再输入一次密码" autocomplete="new-password">
+          <div class="wan_form_msg" id="wan_msg_pw2"></div>
+        </div>
+        <button class="wan_btn wan_btn_primary wan_btn_block" type="submit">注 册</button>
+        <p class="wan_auth_tip">注册即代表同意《本演示项目用户协议（假装存在）》</p>
+      </form>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/register.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+/* 万逸泽的电影 —— 首页样式 */
+.wan_main { padding-top: 22px; }
+
+/* ---------- 轮播图 ---------- */
+.wan_carousel { position: relative; border-radius: 14px; overflow: hidden; box-shadow: var(--wan_shadow); aspect-ratio: 1500 / 500; }
+.wan_carousel_track { display: flex; height: 100%; transition: transform .6s cubic-bezier(.22, .8, .36, 1); }
+.wan_carousel_item { flex: 0 0 100%; height: 100%; }
+.wan_carousel_item img { width: 100%; height: 100%; object-fit: cover; }
+.wan_carousel_btn {
+  position: absolute; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(20, 26, 23, .38); color: #fff; display: flex; align-items: center; justify-content: center;
+  transition: all .25s ease; z-index: 5; backdrop-filter: blur(3px);
+}
+.wan_carousel_btn svg { width: 20px; height: 20px; }
+.wan_carousel_btn:hover { background: var(--wan_green); }
+.wan_carousel_btn.wan_prev { left: 18px; }
+.wan_carousel_btn.wan_next { right: 18px; }
+.wan_carousel_dots { position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); display: flex; gap: 8px; z-index: 5; }
+.wan_carousel_dots span {
+  width: 22px; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, .45); cursor: pointer;
+  transition: all .3s ease;
+}
+.wan_carousel_dots span.wan_active { background: var(--wan_green); width: 34px; }
+
+/* ---------- 热映网格 ---------- */
+.wan_grid_hot .wan_movie_card { position: relative; }
+.wan_grid_hot .wan_movie_poster::after {
+  content: "热映中"; position: absolute; right: 0; top: 0; background: #ff5a5f; color: #fff;
+  font-size: 11px; padding: 3px 9px; border-radius: 0 12px 0 12px; font-weight: 500;
+}
+
+/* ---------- Tab ---------- */
+.wan_tabs { display: flex; align-items: center; gap: 4px; margin-bottom: 16px; flex-wrap: wrap; }
+.wan_tabs button {
+  padding: 6px 16px; border-radius: 18px; color: var(--wan_text-sub); font-size: 14px; transition: all .25s ease;
+}
+.wan_tabs button:hover { color: var(--wan_green); background: var(--wan_green_light); }
+.wan_tabs button.wan_active { background: var(--wan_green); color: #fff; font-weight: 500; }
+.wan_tab_gap { color: var(--wan_line); margin: 0 8px; }
+
+/* ---------- 主侧分栏 ---------- */
+.wan_home_split { display: grid; grid-template-columns: 1fr 320px; gap: 20px; align-items: start; }
+
+/* ---------- 新片行式列表 ---------- */
+.wan_list_rows { background: var(--wan_white); border-radius: var(--wan_radius-lg); box-shadow: var(--wan_shadow); overflow: hidden; }
+.wan_list_row {
+  display: flex; align-items: center; gap: 16px; padding: 16px 20px;
+  border-bottom: 1px solid #f0f3f1; transition: all .25s ease;
+  opacity: 0; transform: translateY(10px);
+}
+.wan_list_row.wan_in { opacity: 1; transform: translateY(0); transition: all .45s ease; }
+.wan_list_row:last-child { border-bottom: none; }
+.wan_list_row:hover { background: #f7fbf8; }
+.wan_row_idx { width: 26px; font-size: 20px; font-weight: 700; color: var(--wan_text-light); font-style: italic; }
+.wan_row_idx.wan_top3 { color: var(--wan_star); }
+.wan_list_row img { width: 52px; height: 72px; object-fit: cover; border-radius: 6px; flex-shrink: 0; background: #eef2ef; }
+.wan_row_main { flex: 1; min-width: 0; }
+.wan_row_title { font-size: 16px; font-weight: 600; }
+.wan_row_title:hover { color: var(--wan_green); }
+.wan_row_year { color: var(--wan_text-light); font-size: 13px; font-weight: 400; }
+.wan_row_meta { color: var(--wan_text-light); font-size: 12px; margin-top: 4px; }
+.wan_row_score { color: var(--wan_star); font-weight: 700; font-size: 17px; text-align: right; }
+.wan_row_votes { color: var(--wan_text-light); font-size: 11px; text-align: right; margin-top: 2px; }
+
+/* ---------- 口碑榜 ---------- */
+.wan_rank_list li a { display: flex; align-items: center; gap: 10px; padding: 8px 4px; border-radius: 6px; transition: all .2s ease; }
+.wan_rank_list li a:hover { background: var(--wan_green_light); }
+.wan_rank_no { width: 20px; text-align: center; color: var(--wan_text-light); font-weight: 700; font-size: 13px; }
+.wan_rank_no.wan_hot_no { color: #ff5a5f; }
+.wan_rank_title { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13.5px; }
+.wan_rank_score { color: var(--wan-star, #f5a623); font-weight: 700; font-size: 13px; }
+
+/* ---------- 热门标签 ---------- */
+.wan_hot_tags { display: flex; flex-wrap: wrap; gap: 8px; }

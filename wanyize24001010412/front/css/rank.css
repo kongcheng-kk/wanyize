@@ -1,0 +1,32 @@
+/* 万逸泽的电影 —— 榜单页样式 */
+.wan_main { padding-top: 22px; }
+
+.wan_rank_tabs { display: flex; gap: 10px; margin: 6px 0 18px; }
+.wan_rank_tabs button {
+  display: inline-flex; align-items: center; gap: 7px; padding: 9px 22px; border-radius: 22px;
+  background: var(--wan_white); color: var(--wan-text-sub, #6b7570); font-size: 14px;
+  box-shadow: var(--wan_shadow); transition: all .25s ease;
+}
+.wan_rank_tabs button svg { width: 15px; height: 15px; }
+.wan_rank_tabs button:hover { color: var(--wan_green); }
+.wan_rank_tabs button.wan_active { background: var(--wan_green); color: #fff; font-weight: 500; box-shadow: var(--wan-shadow-hover, var(--wan_shadow)); }
+
+.wan_rank_desc { color: var(--wan-text-light, #9aa5a0); font-size: 12.5px; margin: 0 2px 12px; }
+.wan_rank_rows { background: var(--wan_white); border-radius: var(--wan_radius-lg); box-shadow: var(--wan-shadow); padding: 8px 0; }
+.wan_rank_row { display: flex; align-items: center; gap: 18px; padding: 16px 24px; border-bottom: 1px solid #f0f3f1; transition: all .22s ease; }
+.wan_rank_row:last-child { border-bottom: none; }
+.wan_rank_row:hover { background: #f7fbf8; }
+.wan_rank_badge {
+  width: 40px; height: 40px; flex-shrink: 0; border-radius: 10px; background: #edf2ee;
+  display: flex; align-items: center; justify-content: center; font-size: 17px; font-weight: 800; color: var(--wan-text-light, #9aa5a0);
+  font-style: italic;
+}
+.wan_rank_badge.wan_rank_top { background: linear-gradient(135deg, #ffd76a, #f5a623); color: #5b3d00; box-shadow: 0 4px 12px rgba(245, 166, 35, .4); }
+.wan_rank_poster img { width: 58px; height: 80px; object-fit: cover; border-radius: 7px; background: #eef2ef; }
+.wan_rank_info { flex: 1; min-width: 0; }
+.wan_rank_title { font-size: 17px; font-weight: 600; }
+.wan_rank_title:hover { color: var(--wan_green); }
+.wan_rank_meta { color: var(--wan-text-light, #9aa5a0); font-size: 12.5px; margin-top: 4px; }
+.wan_rank_votes { margin-top: 2px; }
+.wan_rank_rate { text-align: right; flex-shrink: 0; }
+.wan_rank_score { color: var(--wan-star, #f5a623); font-size: 25px; font-weight: 800; line-height: 1.1; margin-bottom: 4px; }

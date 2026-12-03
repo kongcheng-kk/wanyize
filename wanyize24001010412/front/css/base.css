@@ -1,0 +1,247 @@
+/* =========================================================
+   万逸泽的电影 —— 全局基础样式（模仿豆瓣电影 PC 端）
+   命名规范：所有自定义 ID / 类名以本人姓氏拼音 wan 开头
+   ========================================================= */
+:root {
+  --wan_green: #00b51d;          /* 主色：豆瓣绿 */
+  --wan_green_dark: #009416;
+  --wan_green_light: #e8f7ea;
+  --wan_star: #f5a623;           /* 评分星色 */
+  --wan_bg: #f4f6f5;             /* 页面底色 */
+  --wan_text: #272c2a;           /* 主文字色 */
+  --wan_text_sub: #6b7570;       /* 次级文字色 */
+  --wan_text_light: #9aa5a0;
+  --wan_line: #e3e8e5;           /* 分割线 */
+  --wan_white: #ffffff;
+  --wan_shadow: 0 2px 12px rgba(39, 44, 42, .08);
+  --wan_shadow_hover: 0 6px 22px rgba(0, 181, 29, .16);
+  --wan_radius: 8px;
+  --wan_radius-lg: 12px;
+  --wan_width: 1160px;           /* 版心宽度 */
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "微软雅黑", Helvetica, Arial, sans-serif;
+  background: var(--wan_bg);
+  color: var(--wan_text);
+  font-size: 14px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+a:hover { color: var(--wan_green); }
+ul, ol { list-style: none; }
+img { display: block; max-width: 100%; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+input, select, textarea { font-family: inherit; font-size: 14px; outline: none; }
+table { border-collapse: collapse; }
+
+/* ---------------- 版心 ---------------- */
+.wan_container { width: var(--wan_width); margin: 0 auto; }
+
+/* ---------------- 顶部导航 ---------------- */
+.wan_topbar { background: var(--wan_white); border-bottom: 1px solid var(--wan_line); position: sticky; top: 0; z-index: 100; }
+.wan_topbar_inner { display: flex; align-items: center; height: 64px; gap: 28px; }
+.wan_logo { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.wan_logo_icon {
+  width: 38px; height: 38px; border-radius: 10px;
+  background: linear-gradient(135deg, #00d42f, var(--wan_green));
+  display: flex; align-items: center; justify-content: center; color: #fff;
+}
+.wan_logo_icon svg { width: 22px; height: 22px; }
+.wan_logo_text { font-size: 20px; font-weight: 700; letter-spacing: 1px; color: var(--wan_green); }
+.wan_logo_text em { font-style: normal; font-size: 12px; color: var(--wan_text_light); font-weight: 400; display: block; line-height: 1.1; letter-spacing: 2px; }
+
+.wan_searchbox { flex: 1; max-width: 420px; position: relative; }
+.wan_searchbox input {
+  width: 100%; height: 38px; border: 1px solid var(--wan_line); border-radius: 19px;
+  padding: 0 42px 0 18px; background: #f7f9f8; transition: all .3s ease;
+}
+.wan_searchbox input:focus { border-color: var(--wan_green); background: var(--wan_white); box-shadow: 0 0 0 3px rgba(0, 181, 29, .12); }
+.wan_searchbox .wan_search_btn { position: absolute; right: 6px; top: 6px; width: 26px; height: 26px; border-radius: 50%; color: var(--wan_text-light); display: flex; align-items: center; justify-content: center; }
+.wan_searchbox .wan_search_btn:hover { color: var(--wan_green); }
+
+.wan_nav { display: flex; align-items: center; gap: 6px; margin-left: auto; }
+.wan_nav a {
+  padding: 7px 14px; border-radius: 18px; color: var(--wan_text_sub);
+  transition: all .25s ease; display: flex; align-items: center; gap: 5px;
+}
+.wan_nav a svg { width: 15px; height: 15px; }
+.wan_nav a:hover { background: var(--wan_green_light); color: var(--wan_green_dark); }
+.wan_nav a.wan_active { background: var(--wan_green); color: #fff; font-weight: 500; }
+.wan_user_entry { display: flex; align-items: center; gap: 10px; padding-left: 14px; border-left: 1px solid var(--wan_line); }
+.wan_avatar { width: 32px; height: 32px; border-radius: 50%; background: linear-gradient(135deg, #b9e8c1, var(--wan_green)); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 600; }
+.wan_user_entry .wan_name { max-width: 88px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wan_link_mini { font-size: 12px; color: var(--wan_text-light); cursor: pointer; }
+.wan_link_mini:hover { color: var(--wan_green); }
+
+/* ---------------- 页头标题区 ---------------- */
+.wan_page_head { padding: 30px 0 18px; display: flex; align-items: baseline; gap: 14px; }
+.wan_page_head h1 { font-size: 24px; font-weight: 600; }
+.wan_page_head .wan_sub { color: var(--wan_text-light); font-size: 13px; }
+
+/* ---------------- 通用卡片 ---------------- */
+.wan_card { background: var(--wan_white); border-radius: var(--wan_radius-lg); box-shadow: var(--wan_shadow); padding: 22px; }
+.wan_section { margin-bottom: 26px; }
+.wan_section_head { display: flex; align-items: center; margin-bottom: 16px; }
+.wan_section_head h2 { font-size: 19px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+.wan_section_head h2 svg { width: 20px; height: 20px; color: var(--wan_green); }
+.wan_section_head .wan_more { margin-left: auto; color: var(--wan_text-light); font-size: 13px; display: flex; align-items: center; gap: 3px; }
+.wan_section_head .wan_more svg { width: 13px; height: 13px; }
+.wan_section_head .wan_more:hover { color: var(--wan_green); }
+
+/* ---------------- 按钮 ---------------- */
+.wan_btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  height: 36px; padding: 0 20px; border-radius: 6px; font-size: 14px;
+  transition: all .25s ease; user-select: none;
+}
+.wan_btn svg { width: 15px; height: 15px; }
+.wan_btn_primary { background: var(--wan_green); color: #fff; }
+.wan_btn_primary:hover { background: var(--wan_green_dark); color: #fff; box-shadow: var(--wan_shadow-hover); transform: translateY(-1px); }
+.wan_btn_ghost { border: 1px solid var(--wan_line); color: var(--wan_text_sub); background: var(--wan_white); }
+.wan_btn_ghost:hover { border-color: var(--wan_green); color: var(--wan_green); }
+.wan_btn_danger { background: #ff5a5f; color: #fff; }
+.wan_btn_danger:hover { background: #e14b50; color: #fff; }
+.wan_btn_sm { height: 30px; padding: 0 14px; font-size: 13px; border-radius: 5px; }
+.wan_btn_block { width: 100%; height: 42px; font-size: 15px; }
+.wan_btn:disabled { opacity: .55; cursor: not-allowed; transform: none !important; }
+
+/* ---------------- 电影卡片 ---------------- */
+.wan_grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 18px; }
+.wan_movie_card { background: var(--wan_white); border-radius: var(--wan_radius-lg); overflow: hidden; box-shadow: var(--wan_shadow); transition: all .3s ease; display: flex; flex-direction: column; }
+.wan_movie_card:hover { transform: translateY(-5px); box-shadow: var(--wan_shadow-hover); }
+.wan_movie_poster { position: relative; aspect-ratio: 3 / 4.2; overflow: hidden; background: #eef2ef; }
+.wan_movie_poster img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.wan_movie_card:hover .wan_movie_poster img { transform: scale(1.06); }
+.wan_movie_score {
+  position: absolute; left: 8px; top: 8px; background: rgba(0, 0, 0, .62); color: #ffd76a;
+  font-size: 13px; font-weight: 700; padding: 2px 8px; border-radius: 5px; backdrop-filter: blur(2px);
+}
+.wan_movie_info { padding: 12px 13px 14px; flex: 1; display: flex; flex-direction: column; }
+.wan_movie_name { font-size: 15px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wan_movie_meta { color: var(--wan_text-light); font-size: 12px; margin-top: 3px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.wan_movie_starline { margin-top: auto; padding-top: 8px; display: flex; align-items: center; gap: 6px; }
+.wan_star_rating { display: inline-flex; gap: 1px; color: #d5dcd8; }
+.wan_star_rating svg { width: 12px; height: 12px; }
+.wan_star_rating .wan_on { color: var(--wan_star); }
+.wan_rate_text { color: var(--wan_star); font-weight: 700; font-size: 13px; }
+
+/* ---------------- 星级（大） ---------------- */
+.wan_star_big svg { width: 17px; height: 17px; }
+
+/* ---------------- 表单 ---------------- */
+.wan_form_item { margin-bottom: 18px; }
+.wan_form_item label { display: block; font-size: 13px; color: var(--wan_text_sub); margin-bottom: 7px; font-weight: 500; }
+.wan_form_item input, .wan_form_item select, .wan_form_item textarea {
+  width: 100%; height: 40px; border: 1px solid var(--wan_line); border-radius: 6px;
+  padding: 0 14px; background: #fafcfb; transition: all .25s ease;
+}
+.wan_form_item textarea { height: auto; padding: 10px 14px; resize: vertical; min-height: 90px; }
+.wan_form_item input:focus, .wan_form_item select:focus, .wan_form_item textarea:focus {
+  border-color: var(--wan_green); background: var(--wan_white); box-shadow: 0 0 0 3px rgba(0, 181, 29, .1);
+}
+.wan_form_item input.wan_invalid, .wan_form_item textarea.wan_invalid { border-color: #ff5a5f; box-shadow: 0 0 0 3px rgba(255, 90, 95, .1); }
+.wan_form_msg { font-size: 12px; color: #ff5a5f; margin-top: 5px; min-height: 16px; }
+.wan_form_msg.wan_ok { color: var(--wan_green); }
+
+/* 密码强度条 */
+.wan_pw_strength { display: flex; gap: 5px; margin-top: 7px; }
+.wan_pw_strength i { flex: 1; height: 4px; border-radius: 2px; background: var(--wan_line); transition: background .3s ease; }
+.wan_pw_strength i.wan_s1 { background: #ff9a3c; }
+.wan_pw_strength i.wan_s2 { background: #ffd23c; }
+.wan_pw_strength i.wan_s3 { background: var(--wan_green); }
+
+/* ---------------- Toast 提示 ---------------- */
+.wan_toast_wrap { position: fixed; top: 84px; left: 50%; transform: translateX(-50%); z-index: 999; display: flex; flex-direction: column; align-items: center; gap: 10px; pointer-events: none; }
+.wan_toast {
+  display: flex; align-items: center; gap: 8px; background: rgba(39, 44, 42, .92); color: #fff;
+  padding: 10px 20px; border-radius: 8px; font-size: 14px; box-shadow: 0 6px 20px rgba(0, 0, 0, .18);
+  animation: wan_slide_down .35s ease;
+}
+.wan_toast svg { width: 16px; height: 16px; }
+.wan_toast.wan_success svg { color: #7bf08b; }
+.wan_toast.wan_error svg { color: #ff9a9c; }
+.wan_toast.wan_out { animation: wan_fade_out .3s ease forwards; }
+
+/* ---------------- 模态框 ---------------- */
+.wan_modal_mask {
+  position: fixed; inset: 0; background: rgba(20, 26, 23, .5); z-index: 900;
+  display: flex; align-items: center; justify-content: center; padding: 30px;
+  animation: wan_fade_in .25s ease;
+}
+.wan_modal {
+  background: var(--wan_white); border-radius: var(--wan_radius-lg); box-shadow: 0 18px 60px rgba(0, 0, 0, .22);
+  width: 560px; max-width: 100%; max-height: 86vh; display: flex; flex-direction: column;
+  animation: wan_pop .3s cubic-bezier(.34, 1.4, .64, 1);
+}
+.wan_modal_head { display: flex; align-items: center; padding: 16px 22px; border-bottom: 1px solid var(--wan_line); }
+.wan_modal_head h3 { font-size: 17px; font-weight: 600; }
+.wan_modal_close { margin-left: auto; width: 30px; height: 30px; border-radius: 6px; display: flex; align-items: center; justify-content: center; color: var(--wan_text-light); }
+.wan_modal_close:hover { background: #f2f5f3; color: var(--wan_text); }
+.wan_modal_close svg { width: 16px; height: 16px; }
+.wan_modal_body { padding: 20px 22px; overflow-y: auto; }
+.wan_modal_foot { padding: 14px 22px; border-top: 1px solid var(--wan_line); display: flex; justify-content: flex-end; gap: 10px; }
+
+/* ---------------- 分页 ---------------- */
+.wan_pager { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 28px; }
+.wan_pager button {
+  min-width: 34px; height: 34px; padding: 0 10px; border-radius: 6px;
+  border: 1px solid var(--wan_line); background: var(--wan_white); color: var(--wan_text-sub);
+  transition: all .2s ease; font-size: 13px;
+}
+.wan_pager button:hover:not(:disabled) { border-color: var(--wan_green); color: var(--wan_green); }
+.wan_pager button.wan_cur { background: var(--wan_green); border-color: var(--wan_green); color: #fff; font-weight: 600; }
+.wan_pager button:disabled { opacity: .4; cursor: not-allowed; }
+.wan_pager .wan_page_info { color: var(--wan_text-light); font-size: 12px; margin-left: 8px; }
+
+/* ---------------- 空状态 ---------------- */
+.wan_empty { text-align: center; padding: 60px 0; color: var(--wan_text-light); }
+.wan_empty svg { width: 52px; height: 52px; margin: 0 auto 12px; opacity: .4; }
+
+/* ---------------- 骨架屏 ---------------- */
+.wan_skeleton { background: linear-gradient(90deg, #edf1ee 25%, #f7faf8 50%, #edf1ee 75%); background-size: 200% 100%; animation: wan_shimmer 1.4s ease infinite; border-radius: var(--wan_radius); }
+
+/* ---------------- 回到顶部 ---------------- */
+.wan_backtop {
+  position: fixed; right: 34px; bottom: 60px; width: 44px; height: 44px; border-radius: 50%;
+  background: var(--wan_white); color: var(--wan_green); box-shadow: var(--wan_shadow);
+  display: flex; align-items: center; justify-content: center; z-index: 500;
+  opacity: 0; transform: translateY(14px); pointer-events: none; transition: all .35s ease;
+}
+.wan_backtop svg { width: 20px; height: 20px; }
+.wan_backtop.wan_show { opacity: 1; transform: translateY(0); pointer-events: auto; }
+.wan_backtop:hover { background: var(--wan_green); color: #fff; }
+
+/* ---------------- 页脚 ---------------- */
+.wan_footer { background: #1e2b24; color: #8ea697; margin-top: 46px; padding: 30px 0 26px; }
+.wan_footer .wan_container { display: flex; align-items: center; gap: 30px; }
+.wan_footer .wan_brand { color: #cdf5d3; font-weight: 600; font-size: 15px; display: flex; align-items: center; gap: 8px; }
+.wan_footer .wan_brand svg { width: 18px; height: 18px; }
+.wan_footer .wan_copy { margin-left: auto; font-size: 12px; }
+.wan_footer a { color: #8ea697; }
+.wan_footer a:hover { color: #7bf08b; }
+
+/* ---------------- 标签徽章 ---------------- */
+.wan_tag { display: inline-flex; align-items: center; gap: 4px; background: var(--wan_green_light); color: var(--wan_green_dark); border-radius: 5px; padding: 2px 9px; font-size: 12px; cursor: pointer; transition: all .2s ease; }
+.wan_tag:hover { background: var(--wan_green); color: #fff; }
+.wan_tag svg { width: 12px; height: 12px; }
+.wan_tag.wan_active { background: var(--wan_green); color: #fff; }
+
+/* ---------------- 动画定义 ---------------- */
+@keyframes wan_fade_in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes wan_fade_out { to { opacity: 0; transform: translateY(-8px); } }
+@keyframes wan_slide_down { from { opacity: 0; transform: translateY(-14px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes wan_pop { from { opacity: 0; transform: scale(.92); } to { opacity: 1; transform: scale(1); } }
+@keyframes wan_shimmer { from { background-position: 200% 0; } to { background-position: -200% 0; } }
+@keyframes wan_rise { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: translateY(0); } }
+.wan_rise { animation: wan_rise .5s ease both; }
+.wan_rise_1 { animation-delay: .06s; }
+.wan_rise_2 { animation-delay: .12s; }
+.wan_rise_3 { animation-delay: .18s; }
+.wan_rise_4 { animation-delay: .24s; }

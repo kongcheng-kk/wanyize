@@ -1,0 +1,81 @@
+/* 万逸泽的电影 —— 详情页样式 */
+.wan_detail_wrap { min-height: 60vh; }
+.wan_detail_skeleton { padding-top: 30px; }
+
+/* ---------- 顶部信息区 ---------- */
+.wan_detail_hero { background: linear-gradient(180deg, #1c2b24 0%, #16211c 60%, var(--wan_bg) 100%); padding: 40px 0 26px; }
+.wan_detail_head { display: flex; gap: 30px; }
+.wan_detail_poster { position: relative; flex-shrink: 0; width: 230px; }
+.wan_detail_poster img { width: 230px; border-radius: 12px; box-shadow: 0 10px 34px rgba(0, 0, 0, .45); }
+.wan_detail_year { position: absolute; left: -10px; top: 14px; background: var(--wan_green); color: #fff; font-size: 14px; font-weight: 700; padding: 3px 12px; border-radius: 6px 0 12px 0; }
+.wan_detail_info { color: #e7efe9; flex: 1; padding-top: 6px; }
+.wan_detail_info h1 { font-size: 30px; color: #fff; }
+.wan_title_en { font-size: 16px; font-weight: 400; color: #aebdb3; margin-left: 6px; }
+.wan_detail_rate { display: flex; align-items: center; gap: 16px; margin: 18px 0 6px; }
+.wan_rate_num { font-size: 44px; font-weight: 800; color: #fff; line-height: 1; }
+.wan_rate_side .wan_star_big svg { width: 19px; height: 19px; }
+.wan_rate_side .wan_star_rating svg { color: #4e5f55; }
+.wan_rate_side .wan_star_rating .wan_on { color: var(--wan_star); }
+.wan_rate_meta { color: #8fa198; font-size: 12px; margin-top: 5px; }
+.wan_detail_meta { margin: 14px 0 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 9px 24px; font-size: 13.5px; color: #c3d2c8; }
+.wan_detail_meta b { color: #7d9186; font-weight: 500; margin-right: 10px; display: inline-block; width: 34px; }
+.wan_detail_meta a { color: #8fe6a0; }
+.wan_detail_meta a:hover { text-decoration: underline; }
+.wan_detail_actions { display: flex; gap: 12px; }
+
+/* ---------- 主体两栏 ---------- */
+.wan_detail_body { display: grid; grid-template-columns: 1fr 300px; gap: 20px; align-items: start; padding-bottom: 10px; }
+.wan_detail_side > .wan_card { margin-bottom: 16px; }
+
+/* ---------- 简介 ---------- */
+.wan_synopsis { color: var(--wan_text-sub); font-size: 14.5px; line-height: 1.9; }
+.wan_synopsis.wan_clamp { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.wan_synopsis_toggle { color: var(--wan_green); font-size: 13px; margin-top: 8px; cursor: pointer; width: fit-content; }
+
+/* ---------- 演职员 ---------- */
+.wan_celeb_row { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.wan_celeb_card { text-align: center; transition: all .25s ease; }
+.wan_celeb_card:hover { transform: translateY(-4px); }
+.wan_celeb_card img { width: 86px; height: 86px; border-radius: 50%; margin: 0 auto 8px; object-fit: cover; box-shadow: var(--wan_shadow); }
+.wan_celeb_name { font-size: 14px; font-weight: 600; }
+.wan_celeb_card:hover .wan_celeb_name { color: var(--wan_green); }
+.wan_celeb_role { color: var(--wan_text-light); font-size: 12px; margin-top: 2px; }
+
+/* ---------- 相关推荐网格 ---------- */
+.wan_grid_related { grid-template-columns: repeat(3, 1fr); gap: 14px; }
+
+/* ---------- 侧栏统计 ---------- */
+.wan_side_stats li { display: flex; justify-content: space-between; padding: 9px 2px; border-bottom: 1px dashed #eef2ef; color: var(--wan-text-sub, #6b7570); font-size: 13px; }
+.wan_side_stats li:last-child { border-bottom: none; }
+.wan_side_stats b { color: var(--wan_text); font-weight: 600; }
+
+/* ---------- 评论表单 ---------- */
+.wan_detail_tabs { border-bottom: 1px solid var(--wan_line); margin-bottom: 16px; }
+.wan_review_form { background: #f7faf8; border-radius: var(--wan_radius); padding: 16px; margin-bottom: 20px; }
+.wan_review_rate_row { display: flex; align-items: center; gap: 12px; color: var(--wan-text-sub, #6b7570); font-size: 13px; margin-bottom: 10px; }
+.wan_rate_input { display: inline-flex; gap: 3px; cursor: pointer; }
+.wan_rate_input svg { width: 22px; height: 22px; color: #cfd8d3; transition: transform .18s ease; }
+.wan_rate_input svg.wan_bounce { animation: wan_star_bounce .38s ease; }
+@keyframes wan_star_bounce { 40% { transform: scale(1.35) rotate(8deg); } }
+.wan_rate_input b { color: var(--wan_star); }
+.wan_review_form input { width: 100%; height: 38px; border: 1px solid var(--wan_line); border-radius: 6px; padding: 0 13px; margin-bottom: 10px; background: #fff; }
+.wan_review_form textarea { width: 100%; min-height: 96px; border: 1px solid var(--wan_line); border-radius: 6px; padding: 10px 13px; resize: vertical; background: #fff; }
+.wan_review_form input:focus, .wan_review_form textarea:focus { border-color: var(--wan_green); }
+.wan_review_foot { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; }
+.wan_review_foot .wan_form_msg { color: #ff5a5f; font-size: 12px; }
+
+/* ---------- 评论列表 ---------- */
+.wan_review_item { padding: 18px 4px 14px; border-bottom: 1px solid #f0f3f1; }
+.wan_review_item:last-child { border-bottom: none; }
+.wan_review_head { display: flex; align-items: center; gap: 10px; }
+.wan_review_avatar { width: 34px; height: 34px; font-size: 14px; }
+.wan_review_who b { font-size: 14px; }
+.wan_review_time { color: var(--wan-text-light, #9aa5a0); font-size: 12px; margin-left: 8px; }
+.wan_review_rate { margin-left: auto; display: flex; align-items: center; gap: 7px; }
+.wan_review_rate i { font-style: normal; color: var(--wan_star); font-size: 13px; font-weight: 700; }
+.wan_review_title { font-size: 15.5px; margin: 10px 0 5px; }
+.wan_review_content { color: #3d453f; font-size: 14px; line-height: 1.8; }
+.wan_like_btn { margin-top: 10px; color: var(--wan-text-sub, #6b7570); font-size: 13px; display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 14px; transition: all .2s ease; }
+.wan_like_btn:hover { background: var(--wan_green_light); color: var(--wan_green_dark); }
+.wan_like_btn.wan_liked { color: #ff5a5f; }
+.wan_like_btn svg { width: 13px; height: 13px; }

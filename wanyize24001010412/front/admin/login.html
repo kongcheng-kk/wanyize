@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>管理员登录 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/admin/admin.css">
+</head>
+<body>
+  <div class="wa_login_wrap">
+    <div class="wa_login_card">
+      <div class="wa_login_head">
+        <span class="wa_brand_icon" style="display:flex;width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,#00d42f,#00b51d);align-items:center;justify-content:center;color:#fff">
+          <svg width="28" height="28"><use href="../assets/icons.svg#wan-i-film"/></svg>
+        </span>
+        <h1>后台管理系统</h1>
+        <p>万逸泽的电影 · 仅管理员可访问</p>
+      </div>
+      <form id="wa_login_form" novalidate>
+        <div class="wan_form_item">
+          <label>管理员账号</label>
+          <input type="text" id="wa_login_name" maxlength="20" placeholder="admin" autocomplete="username">
+        </div>
+        <div class="wan_form_item">
+          <label>密码</label>
+          <input type="password" id="wa_login_pw" maxlength="24" placeholder="请输入密码" autocomplete="current-password">
+          <div class="wa_err" id="wa_login_err"></div>
+        </div>
+        <button class="wan_btn wan_btn_primary wan_btn_block" type="submit">登 录</button>
+        <p class="wa_login_tip">演示账号：admin / admin123　·　<a href="../login.html" style="color:#00b51d">返回前台登录</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="../js/admin/admin-common.js"></script>
+  <script>
+  document.getElementById("wa_login_form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const name = document.getElementById("wa_login_name").value.trim();
+    const pw = document.getElementById("wa_login_pw").value;
+    const err = document.getElementById("wa_login_err");
+    if (!name || !pw) { err.textContent = "账号和密码不能为空"; return; }
+    err.textContent = "";
+    const res = await wan_admin_request("/admin/login", { method: "POST", body: { username: name, password: pw } });
+    if (res.code !== 0) { err.textContent = res.message || "登录失败"; return; }
+    localStorage.setItem("wan_admin_token", res.data.token);
+    localStorage.setItem("wan_admin_name", res.data.username);
+    wan_admin_toast("登录成功，正在进入仪表盘");
+    setTimeout(() => location.href = "dashboard.html", 700);
+  });
+  </script>
+</body>
+</html>

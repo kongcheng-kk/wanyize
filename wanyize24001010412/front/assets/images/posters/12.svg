@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g12" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#4a7c8c"/>
+      <stop offset="1" stop-color="#16303a"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g12)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <circle cx="135.0" cy="118" r="30" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.24"/>
+    <circle cx="135.0" cy="118" r="56" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.19"/>
+    <circle cx="135.0" cy="118" r="82" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.14"/>
+    <circle cx="135.0" cy="118" r="108" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.09"/>
+    <circle cx="135.0" cy="118" r="14" fill="#ffffff" opacity="0.35"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">我不是药神</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">Dying to Survive</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">2018</text>
+</svg>

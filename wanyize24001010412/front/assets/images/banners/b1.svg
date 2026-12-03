@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+  <defs>
+    <linearGradient id="bg0" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#12325c"/><stop offset="1" stop-color="#050b18"/>
+    </linearGradient>
+    <radialGradient id="glow0" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg0)"/>
+  <circle cx="1180" cy="250" r="200" fill="url(#glow0)"/>
+  <circle cx="1180" cy="250" r="130" fill="#3b6ea5" opacity="0.85"/>
+  <circle cx="1130" cy="200" r="26" fill="#1c3554" opacity="0.9"/>
+  <circle cx="1235" cy="300" r="18" fill="#1c3554" opacity="0.9"/>
+  <ellipse cx="1180" cy="250" rx="235" ry="52" fill="none" stroke="#9fd8ff" stroke-width="2.5" opacity="0.55" transform="rotate(-16 1180 250)"/>
+  <circle cx="0" cy="0" r="1.2" fill="#ffffff" opacity="0.18"/>
+  <circle cx="137" cy="89" r="2.1" fill="#ffffff" opacity="0.27"/>
+  <circle cx="274" cy="178" r="3.0" fill="#ffffff" opacity="0.36"/>
+  <circle cx="411" cy="267" r="1.2" fill="#ffffff" opacity="0.45"/>
+  <circle cx="548" cy="356" r="2.1" fill="#ffffff" opacity="0.18"/>
+  <circle cx="685" cy="445" r="3.0" fill="#ffffff" opacity="0.27"/>
+  <circle cx="822" cy="34" r="1.2" fill="#ffffff" opacity="0.36"/>
+  <circle cx="959" cy="123" r="2.1" fill="#ffffff" opacity="0.45"/>
+  <circle cx="1096" cy="212" r="3.0" fill="#ffffff" opacity="0.18"/>
+  <circle cx="1233" cy="301" r="1.2" fill="#ffffff" opacity="0.27"/>
+  <circle cx="1370" cy="390" r="2.1" fill="#ffffff" opacity="0.36"/>
+  <circle cx="7" cy="479" r="3.0" fill="#ffffff" opacity="0.45"/>
+  <circle cx="144" cy="68" r="1.2" fill="#ffffff" opacity="0.18"/>
+  <circle cx="281" cy="157" r="2.1" fill="#ffffff" opacity="0.27"/>
+  <circle cx="418" cy="246" r="3.0" fill="#ffffff" opacity="0.36"/>
+  <circle cx="555" cy="335" r="1.2" fill="#ffffff" opacity="0.45"/>
+  <circle cx="692" cy="424" r="2.1" fill="#ffffff" opacity="0.18"/>
+  <circle cx="829" cy="13" r="3.0" fill="#ffffff" opacity="0.27"/>
+  <circle cx="966" cy="102" r="1.2" fill="#ffffff" opacity="0.36"/>
+  <circle cx="1103" cy="191" r="2.1" fill="#ffffff" opacity="0.45"/>
+  <circle cx="1240" cy="280" r="3.0" fill="#ffffff" opacity="0.18"/>
+  <circle cx="1377" cy="369" r="1.2" fill="#ffffff" opacity="0.27"/>
+  <circle cx="14" cy="458" r="2.1" fill="#ffffff" opacity="0.36"/>
+  <circle cx="151" cy="47" r="3.0" fill="#ffffff" opacity="0.45"/>
+  <circle cx="288" cy="136" r="1.2" fill="#ffffff" opacity="0.18"/>
+  <circle cx="425" cy="225" r="2.1" fill="#ffffff" opacity="0.27"/>
+  <circle cx="562" cy="314" r="3.0" fill="#ffffff" opacity="0.36"/>
+  <circle cx="699" cy="403" r="1.2" fill="#ffffff" opacity="0.45"/>
+  <circle cx="836" cy="492" r="2.1" fill="#ffffff" opacity="0.18"/>
+  <circle cx="973" cy="81" r="3.0" fill="#ffffff" opacity="0.27"/>
+  <circle cx="1110" cy="170" r="1.2" fill="#ffffff" opacity="0.36"/>
+  <circle cx="1247" cy="259" r="2.1" fill="#ffffff" opacity="0.45"/>
+  <circle cx="1384" cy="348" r="3.0" fill="#ffffff" opacity="0.18"/>
+  <circle cx="21" cy="437" r="1.2" fill="#ffffff" opacity="0.27"/>
+  <circle cx="158" cy="26" r="2.1" fill="#ffffff" opacity="0.36"/>
+  <circle cx="295" cy="115" r="3.0" fill="#ffffff" opacity="0.45"/>
+  <circle cx="432" cy="204" r="1.2" fill="#ffffff" opacity="0.18"/>
+  <circle cx="569" cy="293" r="2.1" fill="#ffffff" opacity="0.27"/>
+  <circle cx="706" cy="382" r="3.0" fill="#ffffff" opacity="0.36"/>
+  <circle cx="843" cy="471" r="1.2" fill="#ffffff" opacity="0.45"/>
+  <rect x="96" y="186" width="52" height="4" fill="#ffffff" opacity="0.9"/>
+  <text x="96" y="252" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="58" font-weight="700"
+        fill="#ffffff" letter-spacing="6">流浪地球2</text>
+  <text x="98" y="306" font-family="'Microsoft YaHei',sans-serif" font-size="22" fill="#ffffff" opacity="0.82" letter-spacing="2">太阳危机之下 · 人类带着地球去流浪</text>
+  <text x="98" y="352" font-family="'Microsoft YaHei',sans-serif" font-size="15" fill="#ffffff" opacity="0.6" letter-spacing="3">2023 科幻巨制 · 正在热映</text>
+</svg>

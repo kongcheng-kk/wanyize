@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="500" viewBox="0 0 1500 500">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14483c"/><stop offset="1" stop-color="#04211a"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1500" height="500" fill="url(#bg1)"/>
+  <circle cx="1150" cy="180" r="90" fill="#f3e9c8" opacity="0.92"/>
+  <circle cx="1120" cy="150" r="12" fill="#d9caa4" opacity="0.7"/>
+  <circle cx="1180" cy="205" r="9" fill="#d9caa4" opacity="0.7"/>
+  <path d="M 0 500 L 0 330 Q 220 240 430 320 T 900 340 T 1500 300 L 1500 500 Z" fill="#000000" opacity="0.35"/>
+  <path d="M 0 500 L 0 400 Q 300 320 620 395 T 1500 380 L 1500 500 Z" fill="#000000" opacity="0.45"/>
+  <path d="M 640 130 q 8 -28 16 0 q 8 -22 16 0" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+  <path d="M 700 96 q 8 -26 16 0 q 8 -20 16 0" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.25"/>
+  <rect x="96" y="186" width="52" height="4" fill="#ffffff" opacity="0.9"/>
+  <text x="96" y="252" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="58" font-weight="700"
+        fill="#ffffff" letter-spacing="6">长安三万里</text>
+  <text x="98" y="306" font-family="'Microsoft YaHei',sans-serif" font-size="22" fill="#ffffff" opacity="0.82" letter-spacing="2">只要诗在、书在，长安就会在</text>
+  <text x="98" y="352" font-family="'Microsoft YaHei',sans-serif" font-size="15" fill="#ffffff" opacity="0.6" letter-spacing="3">2023 · 国风动画史诗</text>
+</svg>

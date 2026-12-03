@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="378" viewBox="0 0 270 378">
+  <defs>
+    <linearGradient id="g13" x1="0" y1="0" x2="0.25" y2="1">
+      <stop offset="0" stop-color="#8a5a2b"/>
+      <stop offset="1" stop-color="#33200d"/>
+    </linearGradient>
+  </defs>
+  <rect width="270" height="378" fill="url(#g13)"/>
+  <rect x="8" y="8" width="254" height="362" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.25" rx="6"/>
+  <g>
+    <path d="M -174 260 L -140 260 L -54 0 L -88 0 Z" fill="#ffffff" opacity="0.20"/>
+    <path d="M -116 260 L -82 260 L 4 0 L -30 0 Z" fill="#ffffff" opacity="0.10"/>
+    <path d="M -58 260 L -24 260 L 62 0 L 28 0 Z" fill="#ffffff" opacity="0.20"/>
+    <path d="M 0 260 L 34 260 L 120 0 L 86 0 Z" fill="#ffffff" opacity="0.10"/>
+    <path d="M 58 260 L 92 260 L 178 0 L 144 0 Z" fill="#ffffff" opacity="0.20"/>
+    <path d="M 116 260 L 150 260 L 236 0 L 202 0 Z" fill="#ffffff" opacity="0.10"/>
+    <path d="M 174 260 L 208 260 L 294 0 L 260 0 Z" fill="#ffffff" opacity="0.20"/>
+    <path d="M 232 260 L 266 260 L 352 0 L 318 0 Z" fill="#ffffff" opacity="0.10"/>
+    <path d="M 290 260 L 324 260 L 410 0 L 376 0 Z" fill="#ffffff" opacity="0.20"/>
+    <path d="M 348 260 L 382 260 L 468 0 L 434 0 Z" fill="#ffffff" opacity="0.10"/>
+    <path d="M 406 260 L 440 260 L 526 0 L 492 0 Z" fill="#ffffff" opacity="0.20"/>
+  </g>
+  <rect x="0" y="260" width="270" height="118" fill="#000000" opacity="0.42"/>
+  <rect x="26" y="270" width="34" height="3" fill="#ffffff" opacity="0.85"/>
+  <text x="135.0" y="310" text-anchor="middle" font-family="'Microsoft YaHei','PingFang SC',sans-serif"
+        font-size="30" font-weight="700" fill="#ffffff" letter-spacing="2">让子弹飞</text>
+  <text x="135.0" y="338" text-anchor="middle" font-family="Georgia,'Times New Roman',serif"
+        font-size="11.5" fill="#ffffff" opacity="0.75" letter-spacing="1">Let the Bullets Fly</text>
+  <text x="135.0" y="360" text-anchor="middle" font-family="'Microsoft YaHei',sans-serif"
+        font-size="10.5" fill="#ffffff" opacity="0.6" letter-spacing="3">2010</text>
+</svg>

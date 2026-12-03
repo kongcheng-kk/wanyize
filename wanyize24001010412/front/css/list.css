@@ -1,0 +1,18 @@
+/* 万逸泽的电影 —— 列表页样式 */
+.wan_main { padding-top: 22px; }
+
+.wan_filter_card { padding: 6px 22px; margin-bottom: 18px; }
+.wan_filter_row { display: flex; align-items: baseline; gap: 14px; padding: 11px 0; border-bottom: 1px dashed #eef2ef; }
+.wan_filter_row.wan_filter_last { border-bottom: none; }
+.wan_filter_label { color: var(--wan_text-light); font-size: 13px; width: 34px; flex-shrink: 0; }
+.wan_filter_opts { display: flex; flex-wrap: wrap; gap: 2px 6px; }
+.wan_filter_opts button {
+  padding: 3px 12px; border-radius: 15px; color: var(--wan-text-sub, #6b7570); font-size: 13px;
+  transition: all .2s ease; background: transparent;
+}
+.wan_filter_opts button:hover { color: var(--wan_green); }
+.wan_filter_opts button.wan_active { background: var(--wan_green); color: #fff; }
+
+.wan_result_head { display: flex; align-items: baseline; gap: 10px; margin: 4px 2px 14px; color: var(--wan_text-sub); font-size: 13px; }
+.wan_result_kw { color: var(--wan_green); }
+.wan_grid_list { grid-template-columns: repeat(6, 1fr); }

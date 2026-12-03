@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>分类浏览 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/list.css">
+</head>
+<body>
+  <main class="wan_container wan_main">
+    <div class="wan_page_head">
+      <h1>分类浏览</h1>
+      <span class="wan_sub">按类型、年代、地区自由组合筛选</span>
+    </div>
+
+    <div class="wan_card wan_filter_card">
+      <div class="wan_filter_row">
+        <span class="wan_filter_label">类型</span>
+        <div class="wan_filter_opts" id="wan_f_genre"></div>
+      </div>
+      <div class="wan_filter_row">
+        <span class="wan_filter_label">年代</span>
+        <div class="wan_filter_opts" id="wan_f_year"></div>
+      </div>
+      <div class="wan_filter_row">
+        <span class="wan_filter_label">地区</span>
+        <div class="wan_filter_opts" id="wan_f_region"></div>
+      </div>
+      <div class="wan_filter_row wan_filter_last">
+        <span class="wan_filter_label">排序</span>
+        <div class="wan_filter_opts" id="wan_f_sort"></div>
+      </div>
+    </div>
+
+    <div class="wan_list_result">
+      <div class="wan_result_head">
+        <span id="wan_result_count">加载中……</span>
+        <span class="wan_result_kw" id="wan_result_kw"></span>
+      </div>
+      <div class="wan_grid wan_grid_list" id="wan_list_grid"></div>
+      <div class="wan_pager" id="wan_pager"></div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/list.js"></script>
+</body>
+</html>

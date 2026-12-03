@@ -1,0 +1,34 @@
+/* 万逸泽的电影 —— 影人页样式 */
+.wan_main { padding-top: 22px; }
+
+.wan_celeb_search { margin: 4px 0 16px; }
+.wan_celeb_search input {
+  width: 340px; height: 42px; border: 1px solid var(--wan_line); border-radius: 8px;
+  padding: 0 16px; background: var(--wan_white); transition: all .25s ease;
+}
+.wan_celeb_search input:focus { border-color: var(--wan_green); box-shadow: 0 0 0 3px rgba(0, 181, 29, .1); }
+
+.wan_celeb_grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+.wan_celeb_card_lg {
+  display: flex; gap: 18px; background: var(--wan_white); border-radius: var(--wan_radius-lg);
+  box-shadow: var(--wan-shadow, var(--wan_shadow)); padding: 20px; transition: all .25s ease;
+}
+.wan_celeb_card_lg:hover { transform: translateY(-4px); box-shadow: var(--wan-shadow-hover, var(--wan_shadow_hover)); }
+.wan_celeb_card_lg img { width: 96px; height: 96px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.wan_cl_main h3 { font-size: 17px; }
+.wan_cl_main h3 em { font-style: normal; color: var(--wan-text-light, #9aa5a0); font-size: 12.5px; font-weight: 400; margin-left: 6px; }
+.wan_cl_prof { color: var(--wan-green-dark, #009416); font-size: 12.5px; display: block; margin: 4px 0 6px; }
+.wan_cl_main p { color: var(--wan-text-sub, #6b7570); font-size: 13px; line-height: 1.7; }
+.wan_cl_works { margin-top: 8px; font-size: 12px; color: var(--wan-text-light, #9aa5a0); display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+
+/* ---------- 影人详情 ---------- */
+.wan_celeb_hero { display: flex; gap: 28px; padding: 28px; }
+.wan_ch_photo { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; flex-shrink: 0; box-shadow: var(--wan-shadow, var(--wan_shadow)); }
+.wan_ch_info h1 { font-size: 26px; }
+.wan_ch_info h1 em { font-style: normal; font-size: 15px; color: var(--wan-text-light, #9aa5a0); font-weight: 400; margin-left: 8px; }
+.wan_ch_tags { margin: 10px 0; display: flex; gap: 8px; }
+.wan_ch_meta { margin: 10px 0; color: var(--wan-text-sub, #6b7570); font-size: 13.5px; display: grid; gap: 8px; }
+.wan_ch_meta b { color: var(--wan-text-light, #9aa5a0); font-weight: 500; margin-right: 10px; }
+.wan_ch_meta a { color: var(--wan_green); }
+.wan_ch_bio { color: #3d453f; line-height: 1.9; font-size: 14px; max-width: 620px; }
+.wan_grid_celeb { grid-template-columns: repeat(3, 1fr); }

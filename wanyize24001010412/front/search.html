@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>搜索 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/search.css">
+</head>
+<body>
+  <main class="wan_container wan_main">
+    <div class="wan_page_head">
+      <h1>搜索</h1>
+      <span class="wan_sub">支持片名、导演、演员、类型模糊搜索</span>
+    </div>
+
+    <div class="wan_search_big">
+      <svg class="wan_search_icon"><use href="assets/icons.svg#wan-i-search"/></svg>
+      <input id="wan_search_input" type="text" maxlength="40" placeholder="输入关键词，试试「诺兰」「动画」「沈腾」……" autofocus>
+      <button class="wan_btn wan_btn_primary" id="wan_search_go">搜 索</button>
+      <div class="wan_suggest_box" id="wan_suggest_box"></div>
+    </div>
+
+    <div class="wan_search_mid">
+      <section class="wan_card wan_history_card">
+        <div class="wan_section_head" style="margin-bottom:10px">
+          <h2 style="font-size:15px"><svg><use href="assets/icons.svg#wan-i-clock"/></svg>搜索历史</h2>
+          <span class="wan_more" id="wan_clear_history">清空</span>
+        </div>
+        <div id="wan_history_box" class="wan_history_box"></div>
+      </section>
+      <section class="wan_card">
+        <div class="wan_section_head" style="margin-bottom:10px">
+          <h2 style="font-size:15px"><svg><use href="assets/icons.svg#wan-i-fire"/></svg>热门搜索</h2>
+        </div>
+        <div class="wan_history_box" id="wan_hot_words"></div>
+      </section>
+    </div>
+
+    <div class="wan_search_result">
+      <div class="wan_result_head">
+        <span id="wan_search_count"></span>
+      </div>
+      <div id="wan_search_movies" class="wan_grid wan_grid_search"></div>
+      <div id="wan_search_celebs"></div>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/search.js"></script>
+</body>
+</html>

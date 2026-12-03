@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>万逸泽的电影 —— 首页（模仿豆瓣电影）</title>
+  <meta name="description" content="万逸泽的高级网页设计I三级项目：电影信息网站，模仿豆瓣电影 PC 端">
+  <link rel="icon" href="assets/icons.svg#wan-i-film" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+
+  <main class="wan_container wan_main">
+
+    <!-- ============ 轮播图（JS效果1：自动轮播 + 指示器 + 左右切换） ============ -->
+    <section class="wan_carousel" id="wan_carousel" aria-label="精选推荐轮播">
+      <div class="wan_carousel_track" id="wan_carousel_track"></div>
+      <button class="wan_carousel_btn wan_prev" id="wan_car_prev" aria-label="上一张">
+        <svg><use href="assets/icons.svg#wan-i-left"/></svg>
+      </button>
+      <button class="wan_carousel_btn wan_next" id="wan_car_next" aria-label="下一张">
+        <svg><use href="assets/icons.svg#wan-i-right"/></svg>
+      </button>
+      <div class="wan_carousel_dots" id="wan_car_dots"></div>
+    </section>
+
+    <!-- ============ 正在热映 ============ -->
+    <section class="wan_section wan_rise wan_rise_1">
+      <div class="wan_section_head">
+        <h2><svg><use href="assets/icons.svg#wan-i-fire"/></svg>正在热映</h2>
+        <a class="wan_more" href="list.html?is_hot=1">全部 <svg><use href="assets/icons.svg#wan-i-right"/></svg></a>
+      </div>
+      <div class="wan_grid wan_grid_hot" id="wan_hot_grid">
+        <div class="wan_skeleton" style="height:320px"></div><div class="wan_skeleton" style="height:320px"></div>
+        <div class="wan_skeleton" style="height:320px"></div><div class="wan_skeleton" style="height:320px"></div>
+        <div class="wan_skeleton" style="height:320px"></div><div class="wan_skeleton" style="height:320px"></div>
+      </div>
+    </section>
+
+    <!-- ============ 分类浏览（JS效果2：Tab 选项卡切换） ============ -->
+    <section class="wan_section wan_rise wan_rise_2">
+      <div class="wan_section_head">
+        <h2><svg><use href="assets/icons.svg#wan-i-film"/></svg>分类浏览</h2>
+        <a class="wan_more" href="list.html">更多分类 <svg><use href="assets/icons.svg#wan-i-right"/></svg></a>
+      </div>
+      <div class="wan_tabs" id="wan_genre_tabs">
+        <button class="wan_active">热门</button><button>最新</button><button>高分</button>
+        <span class="wan_tab_gap">|</span>
+        <button data-genre="科幻">科幻</button><button data-genre="动画">动画</button>
+        <button data-genre="喜剧">喜剧</button><button data-genre="剧情">剧情</button>
+        <button data-genre="悬疑">悬疑</button><button data-genre="爱情">爱情</button>
+      </div>
+      <div class="wan_grid" id="wan_genre_grid"></div>
+    </section>
+
+    <!-- ============ 一周口碑榜（侧栏 + 主内容） ============ -->
+    <div class="wan_home_split">
+      <section class="wan_section wan_rise wan_rise_3 wan_home_main">
+        <div class="wan_section_head">
+          <h2><svg><use href="assets/icons.svg#wan-i-star"/></svg>新片速递</h2>
+          <a class="wan_more" href="rank.html">全部榜单 <svg><use href="assets/icons.svg#wan-i-right"/></svg></a>
+        </div>
+        <div class="wan_list_rows" id="wan_new_list"></div>
+      </section>
+      <aside class="wan_home_side">
+        <section class="wan_card wan_rank_card wan_rise wan_rise_4">
+          <div class="wan_section_head" style="margin-bottom:10px">
+            <h2 style="font-size:16px"><svg><use href="assets/icons.svg#wan-i-trophy"/></svg>一周口碑榜</h2>
+            <a class="wan_more" href="rank.html" style="font-size:12px">更多</a>
+          </div>
+          <ol class="wan_rank_list" id="wan_week_rank"></ol>
+        </section>
+        <section class="wan_card wan_rise wan_rise_4">
+          <div class="wan_section_head" style="margin-bottom:10px">
+            <h2 style="font-size:16px"><svg><use href="assets/icons.svg#wan-i-tag"/></svg>热门标签</h2>
+          </div>
+          <div class="wan_hot_tags" id="wan_hot_tags"></div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

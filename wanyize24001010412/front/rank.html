@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>排行榜 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/rank.css">
+</head>
+<body>
+  <main class="wan_container wan_main">
+    <div class="wan_page_head">
+      <h1>排行榜</h1>
+      <span class="wan_sub">根据全站评分与热度数据实时计算</span>
+    </div>
+
+    <div class="wan_rank_tabs" id="wan_rank_tabs">
+      <button data-tab="top" class="wan_active"><svg><use href="assets/icons.svg#wan-i-trophy"/></svg>高分榜</button>
+      <button data-tab="weekly"><svg><use href="assets/icons.svg#wan-i-star"/></svg>一周口碑榜</button>
+      <button data-tab="new"><svg><use href="assets/icons.svg#wan-i-fire"/></svg>新片榜</button>
+    </div>
+
+    <div class="wan_rank_body" id="wan_rank_body"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/rank.js"></script>
+</body>
+</html>

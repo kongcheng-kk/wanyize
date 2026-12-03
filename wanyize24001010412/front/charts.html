@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <title>数据图表 —— 万逸泽的电影</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/charts.css">
+</head>
+<body>
+  <main class="wan_container wan_main">
+    <div class="wan_page_head">
+      <h1>数据图表</h1>
+      <span class="wan_sub">全站影片数据统计 · 原生 Canvas 绘制（无图表库）</span>
+    </div>
+
+    <div class="wan_charts_grid">
+      <section class="wan_card wan_chart_card wan_rise">
+        <div class="wan_section_head"><h2><svg><use href="assets/icons.svg#wan-i-chart"/></svg>类型分布</h2><span class="wan_chart_tag">柱状图 · 生长动画</span></div>
+        <canvas id="wan_canvas_genre" width="620" height="360"></canvas>
+      </section>
+      <section class="wan_card wan_chart_card wan_rise wan_rise_1">
+        <div class="wan_section_head"><h2><svg><use href="assets/icons.svg#wan-i-star"/></svg>评分分布</h2><span class="wan_chart_tag">直方图 · 渐显动画</span></div>
+        <canvas id="wan_canvas_rating" width="620" height="360"></canvas>
+      </section>
+      <section class="wan_card wan_chart_card wan_rise wan_rise_2">
+        <div class="wan_section_head"><h2><svg><use href="assets/icons.svg#wan-i-calendar"/></svg>年代趋势</h2><span class="wan_chart_tag">面积图 · 描线动画</span></div>
+        <canvas id="wan_canvas_year" width="620" height="360"></canvas>
+      </section>
+      <section class="wan_card wan_chart_card wan_rise wan_rise_3">
+        <div class="wan_section_head"><h2><svg><use href="assets/icons.svg#wan-i-tag"/></svg>地区占比</h2><span class="wan_chart_tag">环形图 · 扫描动画</span></div>
+        <canvas id="wan_canvas_region" width="620" height="360"></canvas>
+      </section>
+    </div>
+
+    <div class="wan_chart_stats wan_rise wan_rise_3" id="wan_chart_stats"></div>
+  </main>
+
+  <script src="js/common.js"></script>
+  <script src="js/charts.js"></script>
+</body>
+</html>
