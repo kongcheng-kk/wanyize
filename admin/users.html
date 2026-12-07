@@ -1,0 +1,97 @@
+<!--
+  文件名：users.html
+  项目：菜鸟驿站（模仿与制作）—— 高级网页设计I 三级项目
+  作者：万逸泽   学号：24001010412   班级：24004
+  时间：2026-12-07
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="用户实体增删改查、搜索与分页">
+  <title>用户管理 - 菜鸟驿站后台管理</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../fonts/remixicon.css">
+  <link rel="stylesheet" href="../css/wanyize.css">
+</head>
+<body>
+<div class="wan-admin">
+  <aside class="wan-admin-side">
+    <div class="wan-admin-brand">
+      <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+      <span>菜鸟驿站后台</span>
+    </div>
+    <nav class="wan-admin-nav">
+      <a href="index.html"><i class="ri-dashboard-line"></i>仪表盘</a>
+      <a href="parcels.html"><i class="ri-box-3-line"></i>包裹管理</a>
+      <a href="companies.html"><i class="ri-truck-line"></i>快递公司</a>
+      <a href="users.html" class="wan-active"><i class="ri-user-line"></i>用户管理</a>
+      <a href="comments.html"><i class="ri-chat-3-line"></i>评价管理</a>
+    </nav>
+    <div class="wan-admin-side-foot">
+      作者：万逸泽<br>学号：24001010412<br>班级：24004 · 2026-12-07
+    </div>
+  </aside>
+
+  <div class="wan-admin-main">
+    <header class="wan-admin-top">
+      <h1>用户管理</h1>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <span id="wanAdminName" style="font-size:14px;color:var(--wan-text-sub);">—</span>
+        <button class="wan-btn wan-btn-ghost wan-btn-sm" id="wanAdminFront" type="button"><i class="ri-global-line"></i>前台首页</button>
+        <button class="wan-btn wan-btn-danger wan-btn-sm" id="wanAdminLogout" type="button"><i class="ri-logout-box-r-line"></i>退出登录</button>
+      </div>
+    </header>
+    <div class="wan-admin-body">
+<div class="wan-admin-toolbar">
+  <input class="wan-input" type="text" id="wanKw" placeholder="搜索用户名 / 姓名 / 手机号 / 邮箱" autocomplete="off">
+  <button class="wan-btn wan-btn-primary wan-btn-sm" id="wanSearchBtn" type="button"><i class="ri-search-line"></i>搜索</button>
+  <button class="wan-btn wan-btn-ghost wan-btn-sm" id="wanResetBtn" type="button"><i class="ri-refresh-line"></i>重置</button>
+  <span class="wan-spacer"></span>
+  <span id="wanCount" style="font-size:13px;color:var(--wan-text-mute);"></span>
+  <button class="wan-btn wan-btn-green wan-btn-sm" id="wanAddBtn" type="button"><i class="ri-add-line"></i>新增</button>
+</div>
+
+<div class="wan-table-wrap">
+  <table class="wan-table">
+    <thead>
+      <tr>
+              <th>ID</th>
+              <th>用户名</th>
+              <th>真实姓名</th>
+              <th>手机号</th>
+              <th>邮箱</th>
+              <th>角色</th>
+              <th>状态</th>
+              <th>包裹数</th>
+              <th>注册时间</th>
+              <th>操作</th>
+      </tr>
+    </thead>
+    <tbody id="wanTbody"></tbody>
+  </table>
+</div>
+<div class="wan-pager" id="wanPager"></div>
+    </div>
+  </div>
+</div>
+
+<div class="wan-modal-mask" id="wanModal">
+  <div class="wan-modal">
+    <div class="wan-modal-head">
+      <h3 id="wanModalTitle">新增</h3>
+      <button class="wan-modal-close" id="wanModalClose" type="button"><i class="ri-close-line"></i></button>
+    </div>
+    <form id="wanEntityForm" novalidate></form>
+    <div class="wan-modal-foot">
+      <button class="wan-btn wan-btn-ghost" id="wanModalCancel" type="button">取消</button>
+      <button class="wan-btn wan-btn-primary" type="submit" form="wanEntityForm"><i class="ri-save-line"></i>保存</button>
+    </div>
+  </div>
+</div>
+<script src="../js/wanCommon.js"></script>
+<script src="js/wanAdmin.js"></script>
+<script src="js/wanPageUsers.js"></script>
+</body>
+</html>
