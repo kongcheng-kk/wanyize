@@ -1,0 +1,27 @@
+# 依赖与构建产物
+node_modules/
+npm-debug.log*
+
+# 环境变量（含大模型密钥，禁止提交）
+.env
+.env.local
+
+# 运行日志
+server.log
+server.err
+*.log
+
+# SQLite 运行时文件
+*.db-shm
+*.db-wal
+
+# 编辑器与系统文件
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 临时文件
+tmp/
+*.tmp
