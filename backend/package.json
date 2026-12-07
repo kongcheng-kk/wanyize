@@ -1,0 +1,21 @@
+{
+  "name": "wan-cainiao-station-backend",
+  "version": "1.0.0",
+  "description": "菜鸟驿站（模仿与制作）后端服务 - 万逸泽 24001010412",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node db/seed.js",
+    "test": "node tests/wanApiTest.js"
+  },
+  "author": "万逸泽 24001010412",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^11.8.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
