@@ -1,0 +1,171 @@
+<!--
+  文件名：send.html
+  项目：菜鸟驿站（模仿与制作）—— 高级网页设计I 三级项目
+  作者：万逸泽   学号：24001010412   班级：24004
+  时间：2026-12-07
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="在线寄件下单，支持运费估算">
+  <title>我要寄件 - 菜鸟驿站</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="fonts/remixicon.css">
+  <link rel="stylesheet" href="css/wanyize.css">
+</head>
+<body>
+<header class="wan-header" id="wanHeader">
+  <div class="wan-header-inner">
+    <a class="wan-logo" href="index.html">
+      <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+      <span class="wan-logo-text">菜鸟驿站<small>CAINIAO STATION</small></span>
+    </a>
+    <nav class="wan-nav">
+      <a href="index.html">首页</a>
+      <a href="list.html">包裹查询</a>
+      <a href="send.html">我要寄件</a>
+      <a href="ai.html">AI 客服</a>
+      <a href="about.html">关于驿站</a>
+    </nav>
+    <div class="wan-header-search">
+      <input type="text" id="wanHeaderKw" placeholder="输入运单号 / 收件人 / 手机号" autocomplete="off">
+      <button id="wanHeaderSearchBtn" type="button" title="搜索"><i class="ri-search-line"></i></button>
+    </div>
+    <div class="wan-user-area" id="wanUserArea"></div>
+  </div>
+</header>
+<div class="wan-notice">
+  <div class="wan-notice-inner">
+    <span class="wan-notice-tag">公告</span>
+    <span class="wan-notice-text">本驿站每日 08:00-21:00 营业，包裹免费保管 5 天，超期将按快递公司规定退回；寄件满 3 件享 8 折优惠。</span>
+    <span class="wan-notice-tel"><i class="ri-customer-service-2-line"></i> 0411-8888-0412</span>
+  </div>
+</div>
+<main class="wan-main">
+<div class="wan-container" style="padding-bottom:60px;">
+  <nav class="wan-breadcrumb">
+    <a href="index.html">首页</a><i class="ri-arrow-right-s-line"></i><span>我要寄件</span>
+  </nav>
+
+  <div class="wan-detail" style="grid-template-columns:1.4fr 1fr;">
+    <div class="wan-card">
+      <div class="wan-card-title"><i class="ri-send-plane-line"></i>寄件下单</div>
+      <form id="wanSendForm" novalidate>
+        <div class="wan-form-row">
+          <div class="wan-form-item">
+            <label for="wanCompany">快递公司 <i>*</i></label>
+            <select class="wan-select" id="wanCompany"><option value="">请选择快递公司</option></select>
+            <div class="wan-form-error"></div>
+          </div>
+          <div class="wan-form-item">
+            <label for="wanSize">包裹规格 <i>*</i></label>
+            <select class="wan-select" id="wanSize">
+              <option value="小件（<1kg）">小件（&lt;1kg）</option>
+              <option value="中件（1-5kg）" selected>中件（1-5kg）</option>
+              <option value="大件（5-20kg）">大件（5-20kg）</option>
+              <option value="超大件（>20kg）">超大件（&gt;20kg）</option>
+            </select>
+            <div class="wan-form-error"></div>
+          </div>
+        </div>
+        <div class="wan-form-row">
+          <div class="wan-form-item">
+            <label for="wanReceiverName">收件人姓名 <i>*</i></label>
+            <input class="wan-input" type="text" id="wanReceiverName" placeholder="请填写收件人姓名">
+            <div class="wan-form-error"></div>
+          </div>
+          <div class="wan-form-item">
+            <label for="wanReceiverPhone">收件人手机号 <i>*</i></label>
+            <input class="wan-input" type="tel" id="wanReceiverPhone" placeholder="11 位手机号">
+            <div class="wan-form-error"></div>
+          </div>
+        </div>
+        <div class="wan-form-row">
+          <div class="wan-form-item">
+            <label for="wanOrigin">寄件地 <i>*</i></label>
+            <input class="wan-input" type="text" id="wanOrigin" placeholder="例如：辽宁省大连市">
+            <div class="wan-form-error"></div>
+          </div>
+          <div class="wan-form-item">
+            <label for="wanWeight">重量（kg） <i>*</i></label>
+            <input class="wan-input" type="number" id="wanWeight" value="1" min="0.1" step="0.1">
+            <div class="wan-form-error"></div>
+          </div>
+        </div>
+        <div class="wan-form-item">
+          <label for="wanRemark">备注</label>
+          <textarea class="wan-textarea" id="wanRemark" placeholder="易碎品、需要冷藏等特殊说明（选填）"></textarea>
+        </div>
+        <button class="wan-btn wan-btn-primary wan-btn-block" type="submit" id="wanSendBtn">
+          <i class="ri-check-double-line"></i>提交寄件订单
+        </button>
+      </form>
+    </div>
+
+    <div>
+      <div class="wan-card">
+        <div class="wan-card-title"><i class="ri-calculator-line"></i>运费估算</div>
+        <ul class="wan-info-list" id="wanPriceList">
+          <li><span>首重（1kg）</span><span id="wanPriceBase">—</span></li>
+          <li><span>续重费用</span><span id="wanPriceExtra">—</span></li>
+          <li><span>预估运费</span><span id="wanPriceTotal" style="color:var(--wan-blue);font-size:20px;">—</span></li>
+        </ul>
+        <p class="wan-form-tip">运费为站内估算值，实际以快递公司称重计费为准。</p>
+      </div>
+      <div class="wan-card">
+        <div class="wan-card-title"><i class="ri-shield-check-line"></i>寄件须知</div>
+        <ul style="font-size:13px;color:var(--wan-text-sub);line-height:2;">
+          <li>1. 下单后驿站小哥会在 2 小时内联系上门取件。</li>
+          <li>2. 严禁寄递易燃易爆、管制刀具等违禁品。</li>
+          <li>3. 贵重物品建议保价，保价费用另计。</li>
+          <li>4. 寄件满 3 件可享 8 折优惠。</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="wan-footer">
+  <div class="wan-footer-inner">
+    <div>
+      <div class="wan-footer-brand">
+        <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+        <span>菜鸟驿站</span>
+      </div>
+      <p>面向社区与校园的第三方末端物流服务平台，提供包裹暂存、代收代寄、上门取件等一站式服务。</p>
+      <p>地址：辽宁省大连市甘井子区软件园路 8 号一楼</p>
+    </div>
+    <div>
+      <h4>服务导航</h4>
+      <ul>
+        <li><a href="list.html">包裹查询</a></li>
+        <li><a href="send.html">我要寄件</a></li>
+        <li><a href="search.html">全站搜索</a></li>
+        <li><a href="ai.html">AI 客服</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>用户中心</h4>
+      <ul>
+        <li><a href="login.html">登录</a></li>
+        <li><a href="register.html">注册</a></li>
+        <li><a href="profile.html">个人中心</a></li>
+        <li><a href="admin/login.html">后台管理</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>扫码关注</h4>
+      <div class="wan-footer-qr"><i class="ri-qr-code-line"></i></div>
+      <p>扫码查看取件码与物流动态</p>
+    </div>
+  </div>
+  <div class="wan-footer-bottom">
+    Copyright &copy; 2026 菜鸟驿站（模仿与制作） · 作者：<b>万逸泽</b> · 学号：<b>24001010412</b> · 班级：24004 · 仅供教学演示
+  </div>
+</footer>
+<script src="js/wanCommon.js"></script>
+<script src="js/wanSend.js"></script>
+</body>
+</html>

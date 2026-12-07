@@ -1,0 +1,161 @@
+<!--
+  文件名：about.html
+  项目：菜鸟驿站（模仿与制作）—— 高级网页设计I 三级项目
+  作者：万逸泽   学号：24001010412   班级：24004
+  时间：2026-12-07
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="关于菜鸟驿站：服务优势、取件流程与常见问题">
+  <title>关于驿站 - 菜鸟驿站</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="fonts/remixicon.css">
+  <link rel="stylesheet" href="css/wanyize.css">
+</head>
+<body>
+<header class="wan-header" id="wanHeader">
+  <div class="wan-header-inner">
+    <a class="wan-logo" href="index.html">
+      <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+      <span class="wan-logo-text">菜鸟驿站<small>CAINIAO STATION</small></span>
+    </a>
+    <nav class="wan-nav">
+      <a href="index.html">首页</a>
+      <a href="list.html">包裹查询</a>
+      <a href="send.html">我要寄件</a>
+      <a href="ai.html">AI 客服</a>
+      <a href="about.html">关于驿站</a>
+    </nav>
+    <div class="wan-header-search">
+      <input type="text" id="wanHeaderKw" placeholder="输入运单号 / 收件人 / 手机号" autocomplete="off">
+      <button id="wanHeaderSearchBtn" type="button" title="搜索"><i class="ri-search-line"></i></button>
+    </div>
+    <div class="wan-user-area" id="wanUserArea"></div>
+  </div>
+</header>
+<div class="wan-notice">
+  <div class="wan-notice-inner">
+    <span class="wan-notice-tag">公告</span>
+    <span class="wan-notice-text">本驿站每日 08:00-21:00 营业，包裹免费保管 5 天，超期将按快递公司规定退回；寄件满 3 件享 8 折优惠。</span>
+    <span class="wan-notice-tel"><i class="ri-customer-service-2-line"></i> 0411-8888-0412</span>
+  </div>
+</div>
+<main class="wan-main">
+<div class="wan-container" style="padding-bottom:60px;">
+  <div class="wan-about-hero">
+    <img src="images/station1.jpg" alt="菜鸟驿站门店外景">
+    <div class="wan-mask"></div>
+    <div class="wan-text">
+      <h2>服务就在身边</h2>
+      <p>菜鸟驿站是面向社区和校园的第三方末端物流服务平台。我们把快递柜、驿站门店与线上服务打通，让"最后一百米"的取件、寄件更省心。</p>
+    </div>
+  </div>
+
+  <div class="wan-count-row">
+    <div class="wan-count-card"><b class="wan-countup" data-target="100">0</b><span>覆盖城市</span></div>
+    <div class="wan-count-card"><b class="wan-countup" data-target="40000">0</b><span>合作社区</span></div>
+    <div class="wan-count-card"><b class="wan-countup" data-target="48">0</b><span>在库包裹</span></div>
+    <div class="wan-count-card"><b class="wan-countup" data-target="16">0</b><span>服务评价</span></div>
+  </div>
+
+  <div class="wan-section-head" style="margin-top:40px;">
+    <div>
+      <h2 class="wan-section-title">我们的<span>优势</span></h2>
+      <p class="wan-section-sub">不只是代收快递，更是社区便民服务站</p>
+    </div>
+  </div>
+  <div class="wan-grid wan-grid-4">
+    <div class="wan-service-card"><div class="wan-service-icon"><i class="ri-time-line"></i></div><h3>营业时间长</h3><p>每日 08:00-21:00 营业，早出晚归都能取件。</p></div>
+    <div class="wan-service-card"><div class="wan-service-icon"><i class="ri-shield-check-line"></i></div><h3>安全保管</h3><p>包裹分区存放、专人管理，丢失包赔。</p></div>
+    <div class="wan-service-card"><div class="wan-service-icon"><i class="ri-price-tag-3-line"></i></div><h3>寄件实惠</h3><p>多家快递比价，寄件满 3 件享 8 折。</p></div>
+    <div class="wan-service-card"><div class="wan-service-icon"><i class="ri-customer-service-2-line"></i></div><h3>AI 客服</h3><p>7&times;24 小时在线答疑，包裹状态一问即答。</p></div>
+  </div>
+
+  <div class="wan-section-head" style="margin-top:44px;">
+    <div>
+      <h2 class="wan-section-title">常见<span>问题</span></h2>
+      <p class="wan-section-sub">点击问题展开详细说明</p>
+    </div>
+  </div>
+  <div class="wan-card">
+    <ul class="wan-accordion" id="wanFaq">
+      <li>
+        <button class="wan-accordion-head" type="button">包裹最多可以免费保管几天？<i class="ri-arrow-down-s-line"></i></button>
+        <div class="wan-accordion-body"><p>包裹自入库起免费保管 5 天。超过 5 天未取，驿站会短信提醒；超过 7 天将按快递公司规定安排退回。</p></div>
+      </li>
+      <li>
+        <button class="wan-accordion-head" type="button">没有收到取件码短信怎么办？<i class="ri-arrow-down-s-line"></i></button>
+        <div class="wan-accordion-body"><p>可以在本站"包裹查询"页输入运单号或手机号查询取件码，也可以联系 AI 客服或拨打驿站电话 0411-8888-0412。</p></div>
+      </li>
+      <li>
+        <button class="wan-accordion-head" type="button">可以代他人取件吗？<i class="ri-arrow-down-s-line"></i></button>
+        <div class="wan-accordion-body"><p>可以。只要提供正确的取件码或运单号后四位，工作人员核验后即可代取。</p></div>
+      </li>
+      <li>
+        <button class="wan-accordion-head" type="button">寄件怎么收费？<i class="ri-arrow-down-s-line"></i></button>
+        <div class="wan-accordion-body"><p>按重量与寄达地计费，首重 1kg 起算。寄件满 3 件享 8 折，具体报价以下单页实时估算为准。</p></div>
+      </li>
+      <li>
+        <button class="wan-accordion-head" type="button">包裹破损或丢失怎么处理？<i class="ri-arrow-down-s-line"></i></button>
+        <div class="wan-accordion-body"><p>请在取件时当场验视，发现问题立即联系工作人员登记，驿站会协助向快递公司发起理赔。</p></div>
+      </li>
+    </ul>
+  </div>
+
+  <div class="wan-section-head" style="margin-top:44px;">
+    <div>
+      <h2 class="wan-section-title">联系<span>我们</span></h2>
+    </div>
+  </div>
+  <div class="wan-grid wan-grid-3">
+    <div class="wan-card"><div class="wan-card-title"><i class="ri-map-pin-line"></i>驿站地址</div><p style="color:var(--wan-text-sub)">辽宁省大连市甘井子区软件园路 8 号一楼</p></div>
+    <div class="wan-card"><div class="wan-card-title"><i class="ri-phone-line"></i>服务电话</div><p style="color:var(--wan-text-sub)">0411-8888-0412（08:00-21:00）</p></div>
+    <div class="wan-card"><div class="wan-card-title"><i class="ri-mail-line"></i>电子邮箱</div><p style="color:var(--wan-text-sub)">service@wan-station.cn</p></div>
+  </div>
+</div>
+</main>
+<footer class="wan-footer">
+  <div class="wan-footer-inner">
+    <div>
+      <div class="wan-footer-brand">
+        <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+        <span>菜鸟驿站</span>
+      </div>
+      <p>面向社区与校园的第三方末端物流服务平台，提供包裹暂存、代收代寄、上门取件等一站式服务。</p>
+      <p>地址：辽宁省大连市甘井子区软件园路 8 号一楼</p>
+    </div>
+    <div>
+      <h4>服务导航</h4>
+      <ul>
+        <li><a href="list.html">包裹查询</a></li>
+        <li><a href="send.html">我要寄件</a></li>
+        <li><a href="search.html">全站搜索</a></li>
+        <li><a href="ai.html">AI 客服</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>用户中心</h4>
+      <ul>
+        <li><a href="login.html">登录</a></li>
+        <li><a href="register.html">注册</a></li>
+        <li><a href="profile.html">个人中心</a></li>
+        <li><a href="admin/login.html">后台管理</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>扫码关注</h4>
+      <div class="wan-footer-qr"><i class="ri-qr-code-line"></i></div>
+      <p>扫码查看取件码与物流动态</p>
+    </div>
+  </div>
+  <div class="wan-footer-bottom">
+    Copyright &copy; 2026 菜鸟驿站（模仿与制作） · 作者：<b>万逸泽</b> · 学号：<b>24001010412</b> · 班级：24004 · 仅供教学演示
+  </div>
+</footer>
+<script src="js/wanCommon.js"></script>
+<script src="js/wanAbout.js"></script>
+</body>
+</html>

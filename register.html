@@ -1,0 +1,151 @@
+<!--
+  文件名：register.html
+  项目：菜鸟驿站（模仿与制作）—— 高级网页设计I 三级项目
+  作者：万逸泽   学号：24001010412   班级：24004
+  时间：2026-12-07
+-->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="菜鸟驿站账号注册">
+  <title>注册 - 菜鸟驿站</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="fonts/remixicon.css">
+  <link rel="stylesheet" href="css/wanyize.css">
+</head>
+<body>
+<header class="wan-header" id="wanHeader">
+  <div class="wan-header-inner">
+    <a class="wan-logo" href="index.html">
+      <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+      <span class="wan-logo-text">菜鸟驿站<small>CAINIAO STATION</small></span>
+    </a>
+    <nav class="wan-nav">
+      <a href="index.html">首页</a>
+      <a href="list.html">包裹查询</a>
+      <a href="send.html">我要寄件</a>
+      <a href="ai.html">AI 客服</a>
+      <a href="about.html">关于驿站</a>
+    </nav>
+    <div class="wan-header-search">
+      <input type="text" id="wanHeaderKw" placeholder="输入运单号 / 收件人 / 手机号" autocomplete="off">
+      <button id="wanHeaderSearchBtn" type="button" title="搜索"><i class="ri-search-line"></i></button>
+    </div>
+    <div class="wan-user-area" id="wanUserArea"></div>
+  </div>
+</header>
+<div class="wan-notice">
+  <div class="wan-notice-inner">
+    <span class="wan-notice-tag">公告</span>
+    <span class="wan-notice-text">本驿站每日 08:00-21:00 营业，包裹免费保管 5 天，超期将按快递公司规定退回；寄件满 3 件享 8 折优惠。</span>
+    <span class="wan-notice-tel"><i class="ri-customer-service-2-line"></i> 0411-8888-0412</span>
+  </div>
+</div>
+<main class="wan-main">
+<section class="wan-auth">
+  <div class="wan-auth-visual">
+    <img src="images/station2.jpg" alt="驿站取件服务">
+    <div class="wan-auth-visual-text">
+      <h2>加入菜鸟驿站</h2>
+      <p>注册后即可在线寄件、查件、收藏包裹，并享受驿站会员专属优惠。</p>
+      <ul>
+        <li><i class="ri-checkbox-circle-fill"></i>密码采用 bcrypt 加密存储</li>
+        <li><i class="ri-checkbox-circle-fill"></i>手机号、邮箱格式实时校验</li>
+        <li><i class="ri-checkbox-circle-fill"></i>注册即送寄件优惠券</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wan-auth-form">
+    <div class="wan-auth-box">
+      <h1>注册新账号</h1>
+      <p>填写以下信息完成注册，带 * 为必填项</p>
+      <form id="wanRegisterForm" novalidate>
+        <div class="wan-form-item">
+          <label for="wanUsername">用户名 <i>*</i></label>
+          <input class="wan-input" type="text" id="wanUsername" placeholder="字母开头，4-20 位字母数字下划线" autocomplete="username">
+          <div class="wan-form-error"></div>
+        </div>
+        <div class="wan-form-item">
+          <label for="wanRealname">真实姓名</label>
+          <input class="wan-input" type="text" id="wanRealname" placeholder="用于取件核验">
+          <div class="wan-form-error"></div>
+        </div>
+        <div class="wan-form-item">
+          <label for="wanPhone">手机号 <i>*</i></label>
+          <input class="wan-input" type="tel" id="wanPhone" placeholder="11 位中国大陆手机号" autocomplete="tel">
+          <div class="wan-form-error"></div>
+        </div>
+        <div class="wan-form-item">
+          <label for="wanEmail">邮箱</label>
+          <input class="wan-input" type="email" id="wanEmail" placeholder="选填，用于接收通知">
+          <div class="wan-form-error"></div>
+        </div>
+        <div class="wan-form-row">
+          <div class="wan-form-item">
+            <label for="wanPassword">密码 <i>*</i></label>
+            <input class="wan-input" type="password" id="wanPassword" placeholder="不少于 6 位" autocomplete="new-password">
+            <div class="wan-form-error"></div>
+          </div>
+          <div class="wan-form-item">
+            <label for="wanPassword2">确认密码 <i>*</i></label>
+            <input class="wan-input" type="password" id="wanPassword2" placeholder="再次输入密码" autocomplete="new-password">
+            <div class="wan-form-error"></div>
+          </div>
+        </div>
+        <div class="wan-form-item">
+          <label class="wan-check"><input type="checkbox" id="wanAgree"> 我已阅读并同意《驿站服务协议》与《隐私政策》</label>
+          <div class="wan-form-error"></div>
+        </div>
+        <button class="wan-btn wan-btn-primary wan-btn-block" type="submit" id="wanRegisterBtn">
+          <i class="ri-user-add-line"></i>立即注册
+        </button>
+      </form>
+      <div class="wan-auth-switch">已有账号？<a href="login.html">返回登录</a></div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="wan-footer">
+  <div class="wan-footer-inner">
+    <div>
+      <div class="wan-footer-brand">
+        <span class="wan-logo-mark"><i class="ri-box-3-fill"></i></span>
+        <span>菜鸟驿站</span>
+      </div>
+      <p>面向社区与校园的第三方末端物流服务平台，提供包裹暂存、代收代寄、上门取件等一站式服务。</p>
+      <p>地址：辽宁省大连市甘井子区软件园路 8 号一楼</p>
+    </div>
+    <div>
+      <h4>服务导航</h4>
+      <ul>
+        <li><a href="list.html">包裹查询</a></li>
+        <li><a href="send.html">我要寄件</a></li>
+        <li><a href="search.html">全站搜索</a></li>
+        <li><a href="ai.html">AI 客服</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>用户中心</h4>
+      <ul>
+        <li><a href="login.html">登录</a></li>
+        <li><a href="register.html">注册</a></li>
+        <li><a href="profile.html">个人中心</a></li>
+        <li><a href="admin/login.html">后台管理</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>扫码关注</h4>
+      <div class="wan-footer-qr"><i class="ri-qr-code-line"></i></div>
+      <p>扫码查看取件码与物流动态</p>
+    </div>
+  </div>
+  <div class="wan-footer-bottom">
+    Copyright &copy; 2026 菜鸟驿站（模仿与制作） · 作者：<b>万逸泽</b> · 学号：<b>24001010412</b> · 班级：24004 · 仅供教学演示
+  </div>
+</footer>
+<script src="js/wanCommon.js"></script>
+<script src="js/wanRegister.js"></script>
+</body>
+</html>
