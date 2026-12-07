@@ -208,7 +208,7 @@ Authorization: Bearer <token>
         "wan_remark": "",
         "wan_in_time": "2026-12-07 14:58:00",
         "wan_out_time": "2026-12-08 16:58:00",
-        "wan_created_at": "2026-11-20 08:58:00",
+        "wan_created_at": "2026-12-06 08:58:00",
         "wan_company_name": "顺丰速运",
         "wan_company_code": "SF",
         "wan_company_phone": "95538",
@@ -279,7 +279,7 @@ Authorization: Bearer <token>
 {
   "code": 0,
   "message": "ok",
-  "data": { "list": [ { "wan_id": 12, "wan_tracking_no": "JD000020261685", "wan_status": "picked" } ], "total": 6, "page": 1, "size": 8, "totalPages": 1 }
+  "data": { "list": [ { "wan_id": 45, "wan_tracking_no": "YTO000020261685", "wan_receiver_name": "万逸泽", "wan_status": "picked", "wan_pickup_code": "01-06-2665", "wan_cabinet": "C-01-02", "wan_in_time": "2026-12-07 09:45:00" } ], "total": 6, "page": 1, "size": 8, "totalPages": 1 }
 }
 ```
 
@@ -303,9 +303,9 @@ Authorization: Bearer <token>
   "code": 0,
   "message": "ok",
   "data": {
-    "parcel": { "wan_id": 1, "wan_tracking_no": "JD000020261113", "wan_company_name": "京东物流", "wan_cabinet": "A-01-02", "wan_pickup_code": "03-04-1037", "wan_status": "pending" },
+    "parcel": { "wan_id": 1, "wan_tracking_no": "JD000020261113", "wan_company_name": "京东物流", "wan_receiver_name": "张伟", "wan_cabinet": "A-01-02", "wan_pickup_code": "02-02-1037", "wan_status": "pending", "wan_cover": "parcel2.jpg", "wan_origin": "浙江省杭州市" },
     "comments": [
-      { "wan_id": 9, "wan_rating": 5, "wan_content": "取件很方便，扫码就能取，驿站小哥态度好。", "wan_reply": "", "wan_created_at": "2026-11-25 09:00:00", "wan_username": "wanyize", "wan_realname": "万逸泽" }
+      { "wan_id": 1, "wan_rating": 5, "wan_content": "取件很方便，扫码就能取，驿站小哥态度好。", "wan_reply": "", "wan_created_at": "2026-11-25 09:00:00", "wan_username": "wanyize", "wan_realname": "万逸泽" }
     ],
     "related": [ { "wan_id": 13, "wan_tracking_no": "JD000020261672", "wan_status": "pending" } ],
     "track": [
@@ -511,14 +511,14 @@ Authorization: Bearer <token>
   "data": {
     "list": [
       {
-        "wan_fav_id": 3, "wan_fav_time": "2026-12-07 15:42:16",
-        "wan_id": 12, "wan_tracking_no": "JD000020261685", "wan_receiver_name": "万逸泽",
-        "wan_status": "picked", "wan_cabinet": "C-01-02", "wan_pickup_code": "01-06-2665",
-        "wan_in_time": "2026-12-06 07:30:00", "wan_cover": "parcel4.jpg",
+        "wan_fav_id": 1, "wan_fav_time": "2026-11-21 09:00:00",
+        "wan_id": 1, "wan_tracking_no": "JD000020261113", "wan_receiver_name": "张伟",
+        "wan_status": "pending", "wan_cabinet": "A-01-02", "wan_pickup_code": "02-02-1037",
+        "wan_in_time": "2026-11-21 13:13:00", "wan_cover": "parcel2.jpg",
         "wan_company_name": "京东物流", "wan_company_code": "JD"
       }
     ],
-    "total": 1
+    "total": 4
   }
 }
 ```
@@ -636,7 +636,7 @@ Authorization: Bearer <token>
         "wan_id": 1, "wan_username": "wan_admin", "wan_realname": "万逸泽",
         "wan_phone": "13841100412", "wan_email": "wanyize@wan-station.cn",
         "wan_address": "辽宁省大连市甘井子区软件园路 8 号",
-        "wan_role": "admin", "wan_status": 1, "wan_created_at": "2026-12-07 15:42:16",
+        "wan_role": "admin", "wan_status": 1, "wan_created_at": "2026-12-07 15:48:08",
         "wan_parcel_count": 0
       }
     ],
