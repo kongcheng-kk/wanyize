@@ -72,16 +72,28 @@ SQLite 数据库（backend/db/wan-station.db，5 张 wan_ 前缀表）
 - npm ≥ 9（开发环境：10.9.8）
 - 浏览器：Chrome / Edge / Firefox
 
-### 2. 安装依赖
+### 2. 一键启动（推荐）
+
+双击项目根目录下的 `start.bat` 即可：脚本会自动检测 Node.js、首次运行自动安装依赖、启动服务并打开浏览器。
+
+```text
+start.bat  →  http://localhost:3000/
+```
+
+> 端口 3000 被占用时脚本会给出提示，可在 `backend/.env` 中把 `WAN_PORT` 改成其他端口。
+
+### 3. 安装依赖（手动方式）
 
 ```bash
 cd backend
 npm install
 ```
 
-### 3. 配置环境变量
+### 4. 配置环境变量（可选）
 
-复制 `backend/.env.example` 为 `backend/.env`，按需修改：
+**不配置也能正常运行**：端口默认 3000，JWT 密钥有内置默认值，只有 AI 客服需要真实密钥。
+
+如需修改，复制 `backend/.env.example` 为 `backend/.env`，按需修改：
 
 ```ini
 WAN_PORT=3000
@@ -96,7 +108,11 @@ WAN_LLM_MODEL=qwen-plus
 
 > `.env` 含密钥，**不要提交到 Git，也不要放进源码包**。
 
-### 4. 初始化数据库（建表 + 种子数据）
+### 5. 初始化数据库（可选）
+
+源码包已自带数据库文件 `backend/db/wan-station.db`（5 张表、90 条数据），**直接启动即可，无需初始化**。
+
+只有想恢复初始数据时才需要执行（会先删除旧表再重建）：
 
 ```bash
 cd backend
@@ -114,7 +130,7 @@ npm run seed
   wan_favorite: 7 条
 ```
 
-### 5. 启动服务
+### 6. 启动服务（手动方式）
 
 ```bash
 cd backend
@@ -129,14 +145,14 @@ npm start
 | 后台管理 | http://localhost:3000/admin/login.html |
 | 健康检查 | http://localhost:3000/api/health |
 
-### 6. 演示账号
+### 7. 演示账号
 
 | 角色 | 用户名 | 密码 |
 | --- | --- | --- |
 | 管理员（可进后台） | `wan_admin` | `123456` |
 | 普通用户 | `wanyize` | `123456` |
 
-### 7. 接口自测（可选）
+### 8. 接口自测（可选）
 
 ```bash
 cd backend
@@ -144,6 +160,23 @@ npm test
 ```
 
 脚本会依次请求 25 个接口并打印结果，全部通过后写入 `docs/wan-api-test-log.md`。
+
+### 9. 换一台电脑运行 · 常见问题
+
+源码包 `24001010412-万逸泽.zip` 已包含数据库文件与全部前端资源，换电脑只要三步：
+
+1. 安装 Node.js（18 / 20 / 22 LTS 均可，https://nodejs.org/）。
+2. 解压源码包到任意目录（建议使用纯英文路径）。
+3. 双击 `wan-cainiao-station/start.bat`，首次会自动安装依赖，随后自动打开浏览器。
+
+| 可能遇到的问题 | 原因 | 解决办法 |
+| --- | --- | --- |
+| 提示"没有检测到 Node.js" | 未安装 Node 或未加入 PATH | 安装 Node.js 后重新双击 `start.bat` |
+| `npm install` 报 node-gyp / 编译失败 | Node 版本过新，没有对应预编译包 | 换成 Node 20 或 22 LTS 再安装 |
+| 提示端口 3000 被占用 | 本机已有程序占用该端口 | 关闭该程序，或在 `backend/.env` 中修改 `WAN_PORT` |
+| AI 客服显示"未配置大模型密钥" | 源码包不含 `.env`（密钥不外发） | 复制 `.env.example` 为 `.env` 并填写 `WAN_LLM_API_KEY` |
+| 想查看数据库内容 | 数据库是 SQLite 文件 | 用 DBeaver / Navicat / DB Browser for SQLite 打开 `backend/db/wan-station.db` |
+| 想在 MySQL 中查看数据 | 导出文件是 SQLite 语法 | `AUTOINCREMENT`、`PRAGMA` 等语法与 MySQL 不同，需要另行转换 |
 
 ---
 
@@ -155,6 +188,7 @@ wan-cainiao-station/
 ├── login.html  register.html  profile.html
 ├── agents.md                 # 项目规则（命名约定 / 目录约定 / 代码风格）
 ├── README.md                 # 本文件
+├── start.bat                 # Windows 一键启动脚本
 ├── favicon.svg
 ├── css/wanyize.css           # 全站唯一样式文件（本人姓名全拼命名）
 ├── js/                       # wanCommon.js + 10 个页面脚本 + vendor/echarts.min.js
