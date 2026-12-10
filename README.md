@@ -60,7 +60,7 @@ SQLite 数据库（backend/db/wan-station.db，5 张 wan_ 前缀表）
 | 后端 | Node.js 22 + Express 4 | RESTful 接口 + 统一响应 |
 | 数据库 | SQLite（better-sqlite3） | 5 张表，字段统一 `wan_` 前缀 |
 | 鉴权 | JWT（jsonwebtoken）+ bcryptjs | 密码加密存储，token 保存在 localStorage |
-| 大模型 | OpenAI 兼容接口（qwen-plus） | 密钥只在 `backend/.env` |
+| 大模型 | OpenAI 兼容接口（deepseek-chat） | 密钥只在 `backend/.env` |
 
 ---
 
@@ -101,9 +101,9 @@ WAN_JWT_SECRET=wan-station-24001010412-secret
 WAN_JWT_EXPIRES=7d
 
 # 大模型（OpenAI 兼容接口），不填则 AI 客服提示"未配置"
-WAN_LLM_BASE_URL=https://dashscope.aliyuncs.com/compatible-mode/v1
+WAN_LLM_BASE_URL=https://api.deepseek.com/v1
 WAN_LLM_API_KEY=在这里填写你的_API_KEY
-WAN_LLM_MODEL=qwen-plus
+WAN_LLM_MODEL=deepseek-chat
 ```
 
 > `.env` 含密钥，**不要提交到 Git，也不要放进源码包**。
