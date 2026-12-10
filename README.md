@@ -242,3 +242,17 @@ wan-cainiao-station/
 - ECharts 5.5.1，Apache License 2.0，本地副本见 `js/vendor/echarts.min.js`。
 - 图片素材为本项目生成的无文字实拍风格图片（`images/`），未使用任何带文字的截图。
 - 本项目仅用于课程学习，页面风格参考菜鸟驿站官网，不代表菜鸟官方产品。
+
+---
+
+## 八、Git 仓库与发布信息
+
+| 项目 | 内容 |
+| --- | --- |
+| 仓库地址 | https://github.com/kongcheng-kk/wanyize |
+| 项目分支 | `wan-cainiao-station` |
+| 项目地址 | https://github.com/kongcheng-kk/wanyize/tree/wan-cainiao-station |
+| 克隆命令 | `git clone -b wan-cainiao-station https://github.com/kongcheng-kk/wanyize.git` |
+| 提交记录 | 12 次，commit message 遵循 Conventional Commits |
+
+> 说明：该仓库的 `main` 分支是《高级网页设计 I》课程作品集，本项目放在独立分支 `wan-cainiao-station`，克隆时请加 `-b wan-cainiao-station` 参数（或克隆后执行 `git checkout wan-cainiao-station`）。
