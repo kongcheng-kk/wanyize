@@ -253,6 +253,6 @@ wan-cainiao-station/
 | 项目分支 | `wan-cainiao-station` |
 | 项目地址 | https://github.com/kongcheng-kk/wanyize/tree/wan-cainiao-station |
 | 克隆命令 | `git clone -b wan-cainiao-station https://github.com/kongcheng-kk/wanyize.git` |
-| 提交记录 | 12 次，commit message 遵循 Conventional Commits |
+| 提交记录 | 15 次，commit message 遵循 Conventional Commits |
 
 > 说明：该仓库的 `main` 分支是《高级网页设计 I》课程作品集，本项目放在独立分支 `wan-cainiao-station`，克隆时请加 `-b wan-cainiao-station` 参数（或克隆后执行 `git checkout wan-cainiao-station`）。
