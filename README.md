@@ -4,6 +4,22 @@
 
 ---
 
+## 📦 课程项目：菜鸟驿站（模仿与制作）
+
+> 《高级网页设计 I》三级项目 · 路径 A（Node.js + Express + SQLite 真实后端与数据库）
+
+项目源码位于独立分支 **`wan-cainiao-station`**（`main` 分支为本课程作业作品集）：
+
+| 入口 | 地址 |
+| --- | --- |
+| 源码浏览 | https://github.com/kongcheng-kk/wanyize/tree/wan-cainiao-station |
+| 克隆命令 | `git clone -b wan-cainiao-station https://github.com/kongcheng-kk/wanyize.git` |
+| 项目说明 | 见分支内 `README.md`（含本地运行步骤、演示账号、接口与数据库文档索引） |
+
+**快速运行**：解压源码 → 双击 `wan-cainiao-station/start.bat` → 访问 http://localhost:3000/ （管理员 `wan_admin / 123456`，普通用户 `wanyize / 123456`）
+
+---
+
 ## 在线预览
 
 点击下面的链接即可直接看到**渲染后的网页效果**：
